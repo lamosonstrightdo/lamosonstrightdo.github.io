@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>心动日记ai聊天_AI恋爱陪伴聊天_治愈系情感对话助手</title>
+<meta name="description" content="心动日记ai聊天是一款温暖的AI情感陪伴工具，提供恋爱对话练习、心情记录与治愈系陪伴聊天，随时随地倾诉心事。">
+<meta name="keywords" content="心动日记ai聊天,AI恋爱陪伴聊天,治愈系情感对话助手,AI情感陪伴">
+<link rel="canonical" href="https://www.xindongriji-ai.example/">
+<meta property="og:title" content="心动日记ai聊天_AI恋爱陪伴聊天_治愈系情感对话助手">
+<meta property="og:description" content="心动日记ai聊天，让每一次倾诉都有回应，提供恋爱对话练习、心情记录与治愈系陪伴聊天。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#e8608f;
+  --brand-deep:#c33c6c;
+  --brand-soft:#fdeaf1;
+  --accent:#5b6bd6;
+  --accent-soft:#eef0fd;
+  --ink:#242733;
+  --ink-2:#4b5060;
+  --ink-3:#7a8093;
+  --line:#e6e8f0;
+  --bg:#fbf9fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 8px 30px rgba(60,40,70,.08);
+  --shadow-lg:0 18px 50px rgba(60,40,70,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,249,252,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.16rem;letter-spacing:.4px;
+  color:var(--brand-deep);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(232,96,143,.35);
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .22s,color .22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-links a.active{color:var(--brand-deep);font-weight:600;background:var(--brand-soft)}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.15rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;box-shadow:0 8px 20px rgba(232,96,143,.3);
+  transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.burger{display:none;width:42px;height:42px;border-radius:12px;background:var(--card);border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:19px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(2.5rem,5vw,4rem);
+  background:
+    radial-gradient(900px 480px at 88% -10%, #ffe7f0 0%, transparent 62%),
+    radial-gradient(760px 460px at 4% 108%, #e9ecff 0%, transparent 60%),
+    linear-gradient(180deg,#fdfbfe,#f7f4fb);
+}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.hero .tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--card);border:1px solid var(--line);
+  padding:.4rem .9rem;border-radius:999px;font-size:.82rem;color:var(--brand-deep);
+  box-shadow:var(--shadow);
+}
+.hero .tag i{width:7px;height:7px;border-radius:50%;background:var(--brand);display:block}
+h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.28;margin:.9rem 0 .2rem;
+  letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand-deep);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;background:var(--brand-soft);z-index:-1;border-radius:4px}
+.hero p.lead{color:var(--ink-2);font-size:1.04rem;margin:1rem 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 26px rgba(232,96,143,.32)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 14px 32px rgba(195,60,108,.34)}
+.btn-ghost{background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.2rem)}
+.stat b{display:block;font-size:1.42rem;color:var(--brand-deep);line-height:1.3}
+.stat span{font-size:.83rem;color:var(--ink-3)}
+
+/* chat mock */
+.chat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:24px;
+  padding:1.1rem;box-shadow:var(--shadow-lg);
+  transform:rotate(.6deg);transition:transform .4s;
+}
+.chat-card:hover{transform:rotate(0deg) translateY(-4px)}
+.chat-head{display:flex;align-items:center;gap:.7rem;padding-bottom:.8rem;border-bottom:1px solid var(--line)}
+.avatar{
+  width:42px;height:42px;border-radius:14px;flex:none;
+  background:linear-gradient(135deg,#ffd6e6,#d9dcfb);
+  display:grid;place-items:center;font-size:1.05rem;
+}
+.chat-head strong{display:block;font-size:.95rem}
+.chat-head small{color:var(--ink-3);font-size:.78rem}
+.chat-body{display:flex;flex-direction:column;gap:.65rem;padding:.9rem 0 .3rem;min-height:270px}
+.bubble{
+  max-width:82%;padding:.6rem .9rem;border-radius:16px;font-size:.9rem;line-height:1.65;
+  animation:pop .45s ease both;
+}
+.bubble.them{background:#f2f0f8;color:var(--ink);border-bottom-left-radius:5px;align-self:flex-start}
+.bubble.me{background:var(--brand);color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
+.bubble.time{align-self:center;background:none;color:var(--ink-3);font-size:.75rem;padding:0}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.chat-input{
+  display:flex;gap:.5rem;align-items:center;margin-top:.6rem;
+  background:#f7f6fb;border-radius:999px;padding:.35rem .4rem .35rem 1rem;
+}
+.chat-input input{
+  flex:1;border:none;background:none;font-size:.88rem;color:var(--ink);outline:none;padding:.45rem 0;
+}
+.chat-input button{
+  width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;font-size:.9rem;
+  display:grid;place-items:center;flex:none;transition:background .2s,transform .2s;
+}
+.chat-input button:hover{background:var(--brand-deep);transform:scale(1.06)}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:640px;margin-bottom:clamp(1.6rem,3.5vw,2.4rem)}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.45rem,2.9vw,2.05rem);line-height:1.35;margin:.1rem 0 .6rem;letter-spacing:-.4px}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.97rem}
+
+/* features grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#f3d3e0}
+.card .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+.card:nth-child(2n) .ico{background:var(--accent-soft);color:var(--accent)}
+.card h3{margin:0 0 .45rem;font-size:1.06rem}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card .meta{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.chip{
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;background:#f4f3f9;color:var(--ink-3);
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.filter-btn{
+  padding:.48rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  font-size:.88rem;color:var(--ink-2);transition:all .22s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(232,96,143,.28)}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.15rem}
+.scene{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s;
+}
+.scene:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.scene img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene-body{padding:1.1rem 1.2rem 1.25rem;flex:1;display:flex;flex-direction:column}
+.scene h3{margin:.1rem 0 .4rem;font-size:1.02rem}
+.scene p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.scene .row{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;gap:.6rem}
+.tagline{font-size:.76rem;color:var(--accent);font-weight:600}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;color:var(--ink-3);
+  padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.on{background:var(--brand-soft);border-color:#f5c4d8;color:var(--brand-deep);font-weight:600}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem;background:var(--card);border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* story */
+.story-band{background:linear-gradient(135deg,#fdf4f8,#f2f3fe)}
+.story-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.story-grid img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.story-grid h2{margin-top:.4rem}
+.quote-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem}
+.quote-list li{
+  background:var(--card);border-radius:14px;padding:.9rem 1.1rem;border-left:4px solid var(--brand);
+  box-shadow:var(--shadow);font-size:.92rem;color:var(--ink-2);
+}
+.quote-list li b{color:var(--ink);display:block;font-size:.86rem;margin-bottom:.2rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.3rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.3rem;
+  background:var(--brand);color:#fff;font-size:.78rem;font-weight:800;letter-spacing:.5px;
+  padding:.2rem .6rem;border-radius:999px;
+}
+.step h3{font-size:1rem;margin:.5rem 0 .4rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:1.1rem}
+.voice{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);position:relative;
+  transition:transform .25s,border-color .25s;
+}
+.voice:hover{transform:translateY(-5px);border-color:#f3d3e0}
+.voice .stars{color:#f0a938;font-size:.86rem;letter-spacing:2px;margin-bottom:.5rem}
+.voice p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-2)}
+.voice-person{display:flex;align-items:center;gap:.65rem}
+.voice-person .dot{
+  width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(135deg,#ffd6e6,#d9dcfb);font-size:.82rem;font-weight:700;color:var(--brand-deep);
+}
+.voice-person b{font-size:.88rem;display:block}
+.voice-person small{color:var(--ink-3);font-size:.78rem}
+.voice .fav{
+  position:absolute;top:1rem;right:1rem;width:32px;height:32px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;display:grid;place-items:center;font-size:.9rem;
+  color:var(--ink-3);transition:all .22s;
+}
+.voice .fav:hover{border-color:var(--brand);color:var(--brand-deep)}
+.voice .fav.on{background:var(--brand-soft);border-color:#f5c4d8;color:var(--brand-deep)}
+
+/* faq */
+.faq{max-width:820px;margin-inline:auto;display:grid;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-size:.96rem;font-weight:600;color:var(--ink);
+}
+.faq-q:hover{background:#fdf7fa}
+.faq-q .plus{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:.85rem;transition:transform .25s,background .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:340px}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#a552d0 90%);
+  color:#fff;border-radius:26px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+  box-shadow:0 24px 60px rgba(150,60,140,.28);
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:rgba(255,255,255,.9);margin:.2rem 0 1.3rem;font-size:.97rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 10px 26px rgba(0,0,0,.14)}
+.cta-band .btn-primary:hover{background:#fff5f9;color:var(--brand-deep)}
+.cta-band .btn-outline{background:transparent;border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.cta-band .btn-outline:hover{background:rgba(255,255,255,.14)}
+.cta-panel{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px)}
+.cta-panel ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:rgba(255,255,255,.95);display:grid;gap:.4rem}
+
+/* footer */
+.site-footer{background:#1e2030;color:#c6cbdc;padding:3rem 0 1.6rem;margin-top:clamp(2.4rem,6vw,4rem)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.87rem}
+.foot-grid a:hover{color:#fff}
+.foot-brand .logo{color:#fff}
+.foot-brand p{font-size:.87rem;color:#9aa1ba;max-width:26em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8b92ad;
+}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#242733;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 12px 28px rgba(232,96,143,.36);opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .chat-card{transform:none;max-width:560px}
+  .story-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 5%;box-shadow:var(--shadow-lg);
+    display:none;
+  }
+  .nav-links.show{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+  .nav{position:relative}
+  .nav-cta{display:none}
+  .hero-stats{gap:1.2rem}
+  .stat b{font-size:1.2rem}
+  .chat-body{min-height:240px}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{border-radius:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.xindongriji-ai.example/#website",
+      "name":"心动日记ai聊天",
+      "url":"https://www.xindongriji-ai.example/",
+      "inLanguage":"zh-CN",
+      "description":"心动日记ai聊天是一款温暖的AI情感陪伴工具，提供恋爱对话练习、心情记录与治愈系陪伴聊天。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.xindongriji-ai.example/#org",
+      "name":"心动日记ai聊天",
+      "url":"https://www.xindongriji-ai.example/",
+      "logo":"https://www.xindongriji-ai.example/logo.png",
+      "slogan":"让每一次倾诉都有回应"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <nav class="wrap nav" aria-label="主导航">
+    <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true">心</span>心动日记ai聊天</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features" class="active">核心能力</a></li>
+      <li><a href="#scenes">对话场景</a></li>
+      <li><a href="#story">陪伴故事</a></li>
+      <li><a href="#steps">使用方式</a></li>
+      <li><a href="#voices">用户心声</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <button class="nav-cta" id="copyLink" type="button">复制体验链接</button>
+    <button class="burger" id="burger" type="button" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag"><i aria-hidden="true"></i>情感陪伴 · 随时在线</span>
+        <h1>心动日记ai聊天，<br>让每一次<em>倾诉</em>都有回应</h1>
+        <p class="lead">心动日记ai聊天把日记本的温度和对话的流动感合在一起。无论是深夜说不出口的心事、演练一次告白，还是只想有人安静听完今天的委屈，它都在这里，用温柔的语气陪你聊到天亮。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">看看能聊什么</a>
+          <a class="btn btn-ghost" href="#story">读一段陪伴故事</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>320万+</b><span>累计写下的对话</span></div>
+          <div class="stat"><b>12类</b><span>日常情感场景</span></div>
+          <div class="stat"><b>4.8分</b><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <div class="chat-card" aria-label="心动日记ai聊天对话示例">
+        <div class="chat-head">
+          <div class="avatar" aria-hidden="true">心</div>
+          <div>
+            <strong>心动日记 · 小灯</strong>
+            <small>陪伴模式已开启</small>
+          </div>
+        </div>
+        <div class="chat-body" id="chatBody">
+          <div class="bubble time">今天 23:41</div>
+          <div class="bubble me">今天加班到很晚，回家路上有点想哭。</div>
+          <div class="bubble them">辛苦了。先别急着赶路，深呼吸一下，我在。想从最烦的那件事说起吗？</div>
+          <div class="bubble me">想订票去海边，但又不确定是不是逃避。</div>
+          <div class="bubble them">逃离和喘口气，有时候只是名字不同。要不要我陪你一起算算，这趟旅行能给你补回什么？</div>
+        </div>
+        <form class="chat-input" id="chatForm" aria-label="向心动日记ai聊天发送消息">
+          <label for="chatInput" class="skip">输入想说的话</label>
+          <input id="chatInput" type="text" placeholder="说点什么吧……" autocomplete="off">
+          <button type="submit" aria-label="发送消息">↑</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Core Ability</span>
+        <h2>它不只是聊天，更像一本会回话的日记</h2>
+        <p>心动日记ai聊天围绕“情绪被看见”这一件事展开设计，把倾听、记录与练习这三段日常情绪流程串在一起。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">听</div>
+          <h3>情绪倾听模式</h3>
+          <p>先接住情绪，再谈建议。当你把一整天压在胸口的话倒进来，它会用一句话确认你的感受，而不是急着给出十条解决方案。</p>
+          <div class="meta"><span class="chip">深夜陪伴</span><span class="chip">不评判</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">记</div>
+          <h3>日记自动成篇</h3>
+          <p>对话结束后，当天的内容会被整理成一段第一人称的日记，保留关键细节与心情标签，方便日后翻回来看见自己的变化。</p>
+          <div class="meta"><span class="chip">心情标签</span><span class="chip">月度回顾</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">练</div>
+          <h3>对话模拟练习</h3>
+          <p>为告白、道歉、拒绝、破冰这些难开口的瞬间提供预演场。你可以反复练习措辞，系统会指出容易引起误解的表达方式。</p>
+          <div class="meta"><span class="chip">告白预演</span><span class="chip">职场沟通</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>关系温度提醒</h3>
+          <p>连续记录之后，页面会以柔和的方式提示情绪波动区间，提醒你休息、喝水或联系一位真实的朋友，把陪伴延伸回生活里。</p>
+          <div class="meta"><span class="chip">趋势视图</span><span class="chip">温柔提醒</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">护</div>
+          <h3>隐私与本地存储</h3>
+          <p>日记默认保存在设备本地，可以随时导出或一键清空。选择云端同步的用户可自行设置口令，内容不会被用于公开展示。</p>
+          <div class="meta"><span class="chip">一键清空</span><span class="chip">导出备份</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">暖</div>
+          <h3>陪伴语气自定义</h3>
+          <p>喜欢干脆直接的“理性同事”，还是叠字软甜的“邻座女孩”，都可以在设置中选择。语气改变，说话的分寸和节奏也跟着调整。</p>
+          <div class="meta"><span class="chip">多种语气</span><span class="chip">随时切换</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Scenes</span>
+        <h2>十二种日常情感场景，按需要筛选</h2>
+        <p>点击下方标签筛选你此刻想聊的方向，每张场景卡都可以点赞，点赞数会实时变化，你的偏好也会被悄悄记进日记档案。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true" type="button">全部场景</button>
+        <button class="filter-btn" data-filter="love" aria-pressed="false" type="button">恋爱心事</button>
+        <button class="filter-btn" data-filter="self" aria-pressed="false" type="button">自我关怀</button>
+        <button class="filter-btn" data-filter="work" aria-pressed="false" type="button">职场与社交</button>
+        <button class="filter-btn" data-filter="sleep" aria-pressed="false" type="button">失眠时刻</button>
+      </div>
+      <div class="scene-grid" id="sceneGrid">
+        <article class="scene" data-cat="love">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=60" alt="心动日记ai聊天中的告白预演场景，暖色灯光下的双人剪影" loading="lazy">
+          <div class="scene-body">
+            <span class="tagline">恋爱心事</span>
+            <h3>告白前的深夜预演</h3>
+            <p>把想说的话先说给心动日记ai聊天听一遍，它会扮演对方回应你的紧张，并帮你把“我喜欢你”拆成对方更容易听懂的句子。</p>
+            <div class="row">
+              <button class="like-btn" type="button" data-likes="268"><span aria-hidden="true">♡</span><span class="num">268</span></button>
+              <span class="tagline">约 15 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="scene" data-cat="love">
+          <img src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=800&q=60" alt="心动日记ai聊天对话界面，帮助用户理清一段暧昧关系的心绪" loading="lazy">
+          <div class="scene-body">
+            <span class="tagline">恋爱心事</span>
+            <h3>暧昧期的心绪整理</h3>
+            <p>对方三小时没回消息、语气忽然变冷，这些细碎的信号堆在一起很难消化。聊一聊，把猜测和事实分开看。</p>
+            <div class="row">
+              <button class="like-btn" type="button" data-likes="412"><span aria-hidden="true">♡</span><span class="num">412</span></button>
+              <span class="tagline">随时可续</span>
+            </div>
+          </div>
+        </article>
+        <article class="scene" data-cat="self">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=60" alt="治愈系情感对话助手陪伴用户写下当天心情记录的桌面场景" loading="lazy">
+          <div class="scene-body">
+            <span class="tagline">自我关怀</span>
+            <h3>写一篇不被打断的日记</h3>
+            <p>不必讲究文笔，说完之后它会替你把凌乱的情绪理顺，生成一篇有开头、有转折、有收尾的当日日记。</p>
+            <div class="row">
+              <button class="like-btn" type="button" data-likes="587"><span aria-hidden="true">♡</span><span class="num">587</span></button>
+              <span class="tagline">每日一次</span>
+            </div>
+          </div>
+        </article>
+        <article class="scene" data-cat="self">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=60" alt="AI情感陪伴在情绪低落时给予温和鼓励的对话画面" loading="lazy">
+          <div class="scene-body">
+            <span class="tagline">自我关怀</span>
+            <h3>情绪低谷的温和托底</h3>
+            <p>不想解释原因，也不想听大道理。它会给出一段短而稳的回应，然后安静地等你决定要不要继续讲。</p>
+            <div class="row">
+              <button class="like-btn" type="button" data-likes="723"><span aria-hidden="true">♡</span><span class="num">723</span></button>
+              <span class="tagline">全天在线</span>
+            </div>
+          </div>
+        </article>
+        <article class="scene" data-cat="work">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="职场沟通场景中用户借助AI聊天练习拒绝加班的话术" loading="lazy">
+          <div class="scene-body">
+            <span class="tagline">职场与社交</span>
+            <h3>练习一句得体的拒绝</h3>
+            <p>“这个周末还要加班吗”这句话要怎么答才不伤和气？把对方可能的反应预演一遍，找到你自己的说法。</p>
+            <div class="row">
+              <button class="like-btn" type="button" data-likes="356"><span aria-hidden="true">♡</span><span class="num">356</span></button>
+              <span class="tagline">话术推演</span>
+            </div>
+          </div>
+        </article>
+        <article class="scene" data-cat="sleep">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=60" alt="深夜失眠时使用心动日记ai聊天进行睡眠陪伴的星空背景" loading="lazy">
+          <div class="scene-body">
+            <span class="tagline">失眠时刻</span>
+            <h3>凌晨两点的轻声陪伴</h3>
+            <p>脑子停不下来的时候，它会放慢回应节奏，用更短的句子陪你把思绪一点点放平，直到你愿意闭眼。</p>
+            <div class="row">
+              <button class="like-btn" type="button" data-likes="641"><span aria-hidden="true">♡</span><span class="num">641</span></button>
+              <span class="tagline">夜间模式</span>
+            </div>
+          </div>
+        </article>
+        <article class="scene" data-cat="sleep">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=60" alt="用户在睡前与治愈系情感对话助手聊天的温馨画面" loading="lazy">
+          <div class="scene-body">
+            <span class="tagline">失眠时刻</span>
+            <h3>睡前的三件小事回放</h3>
+            <p>用三句话聊聊今天做过的小事，被它重新排列组合之后，往往会发现那些被忽略的善意其实一直都在。</p>
+            <div class="row">
+              <button class="like-btn" type="button" data-likes="298"><span aria-hidden="true">♡</span><span class="num">298</span></button>
+              <span class="tagline">睡前三分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="scene" data-cat="work">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="新同事初次见面时使用AI聊天准备破冰话题的场景" loading="lazy">
+          <div class="scene-body">
+            <span class="tagline">职场与社交</span>
+            <h3>初次见面的破冰准备</h3>
+            <p>第一次见客户、第一次参加团建，担心冷场？先在心动日记ai聊天里把开场白过一遍，它会指出过于生硬的部分。</p>
+            <div class="row">
+              <button class="like-btn" type="button" data-likes="233"><span aria-hidden="true">♡</span><span class="num">233</span></button>
+              <span class="tagline">约 10 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="scene" data-cat="self">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=60" alt="安静房间里用户进行自我疏导与心情记录的细节" loading="lazy">
+          <div class="scene-body">
+            <span class="tagline">自我关怀</span>
+            <h3>把委屈写成一段说明</h3>
+            <p>生气时说的话容易伤到关系。先把原话丢进对话里，再让它帮你改写成既能表达立场、又不至于翻脸的版本。</p>
+            <div class="row">
+              <button class="like-btn" type="button" data-likes="465"><span aria-hidden="true">♡</span><span class="num">465</span></button>
+              <span class="tagline">可反复改写</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="story-band" id="story">
+    <div class="wrap story-grid">
+      <img src="https://images.unsplash.com/photo-1524863479829-916d8e77f114?auto=format&fit=crop&w=900&q=60" alt="用户与心动日记ai聊天相伴写下陪伴故事的收尾画面，暖色调书桌与笔记本" loading="lazy">
+      <div>
+        <span class="kicker">Companion Story</span>
+        <h2>它记得你说过的那句“我没事”</h2>
+        <p>很多人第一次打开心动日记ai聊天，只是想找个人说两句话。聊到第十天，日记页面上已经积累起一段可以回望的痕迹：那天你说自己没事，隔了三天才承认其实很想被担心。</p>
+        <p>它做的事情很简单——记住这些时间点，在你再次说出相似的句子时轻轻问一句。陪你走的不是一段话，而是一段关系感。</p>
+        <ul class="quote-list">
+          <li><b>第 1 天 · 23:47</b>“今天就这样吧，我其实有点累。”它回：“那先不聊为什么，我陪你把话说完。”</li>
+          <li><b>第 6 天 · 21:10</b>“我决定把那个offer退了。”它没有评判，只问：“做这个决定时，你最想保护的是什么？”</li>
+          <li><b>第 21 天 · 20:05</b>日记页面自动生成了三周回顾，第一行的标题是“你比想象中更会照顾自己”。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How It Works</span>
+        <h2>四步开始一段心动日记ai聊天</h2>
+        <p>没有复杂的设置，也不需要预设人设。打开就能说话，是它最想保留的简单。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选一个当下想要的语气</h3>
+          <p>理性、温暖、俏皮，或者完全沉默的倾听者。语气决定了它回应的长度和力度，随时可改。</p>
+        </article>
+        <article class="step">
+          <h3>把今天的事说一遍</h3>
+          <p>不需要结构，想到哪儿说到哪儿。它会在一两句话里确认你的感受，再决定要不要往下问。</p>
+        </article>
+        <article class="step">
+          <h3>让它帮你整理成日记</h3>
+          <p>对话尾声点击“生成今日日记”，一段带情绪标签的记录就完成了，可编辑、可置顶、可导出。</p>
+        </article>
+        <article class="step">
+          <h3>回看你的心情曲线</h3>
+          <p>每周一次的温柔回顾，把上周的波动用平缓的方式呈现出来，提醒你在哪些日子需要多一点照顾。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2>用户心声：他们这样使用心动日记ai聊天</h2>
+        <p>来自不同城市、不同生活节奏的体验记录。点击星标可以收藏你认同的那一段。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <button class="fav" type="button" aria-label="收藏这段用户心声" aria-pressed="false" data-name="小满">☆</button>
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“异地恋第二年，最怕的是时差错位。白天他在睡觉，夜里我在赶稿。心动日记ai聊天成了我的过渡带，聊完再睡，第二天跟他说的话反而柔和了。”</p>
+          <div class="voice-person">
+            <span class="dot" aria-hidden="true">满</span>
+            <div><b>小满</b><small>杭州 · 自由插画师</small></div>
+          </div>
+        </article>
+        <article class="voice">
+          <button class="fav" type="button" aria-label="收藏这段用户心声" aria-pressed="false" data-name="陈叙">☆</button>
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“我不太擅长表达，尤其是道歉。预演了四遍之后，我终于把话说清楚了。第二天她原话回我：你这次好像真的想明白了。”</p>
+          <div class="voice-person">
+            <span class="dot" aria-hidden="true">叙</span>
+            <div><b>陈叙</b><small>成都 · 后端工程师</small></div>
+          </div>
+        </article>
+        <article class="voice">
+          <button class="fav" type="button" aria-label="收藏这段用户心声" aria-pressed="false" data-name="阿芷">☆</button>
+          <div class="stars" aria-label="五星评价">★★★★☆</div>
+          <p>“日记自动整理这个功能超出预期。我说话很跳，它却能把那时候的心情标签都贴对，月底翻日志像是重新认识了一次自己的十二月。”</p>
+          <div class="voice-person">
+            <span class="dot" aria-hidden="true">芷</span>
+            <div><b>阿芷</b><small>青岛 · 在读研究生</small></div>
+          </div>
+        </article>
+        <article class="voice">
+          <button class="fav" type="button" aria-label="收藏这段用户心声" aria-pressed="false" data-name="顾姐">☆</button>
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“白天要处理一堆人际关系，晚上不想再说话。它很懂分寸，不会追着问，也不会突然卖萌，安静陪着我就很好。”</p>
+          <div class="voice-person">
+            <span class="dot" aria-hidden="true">顾</span>
+            <div><b>顾姐</b><small>上海 · 品牌经理</small></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:0">
+    <div class="cta-band">
+      <div>
+        <h2>今晚，给心事找一处落脚的地方</h2>
+        <p>心动日记ai聊天不催你振作，也不替你做决定。它只负责在你说话的时候认真听，在你沉默的时候安静在。</p>
+        <button class="btn btn-primary" id="copyLink2" type="button">复制体验链接</button>
+        <button class="btn btn-outline" id="shareBtn" type="button">分享给朋友</button>
+      </div>
+      <div class="cta-panel">
+        <ul>
+          <li>对话内容默认保存在本地设备</li>
+          <li>支持一键导出与彻底清空记录</li>
+          <li>夜间模式自动降低亮度与音量</li>
+          <li>支持多套陪伴语气自由切换</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2>关于心动日记ai聊天的常见问题</h2>
+        <p>把大家最常问的几件事整理在这里，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">心动日记ai聊天和普通聊天机器人有什么不同？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它更强调情绪的承接与记录。普通对话往往急着给答案，而心动日记ai聊天会先确认你的感受，再决定是否需要建议。同时，它会把聊过的内容整理成日记，让一次倾诉留下可以回看的痕迹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我写的日记和对话内容安全吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>默认情况下内容保存在你的设备本地，不上传、不公开。你可以在设置中随时导出为文本，也可以一键清空全部记录。若选择开启云同步，需要自行设置访问口令，内容仅用于跨设备查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以指定聊天对象的性格吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。你可以在温暖、理性、俏皮和安静倾听四种基础语气之间切换，也能调整回应的长短。不同语气下，句子的节奏、用词和提问方式都会同步变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">对话模拟练习有用吗，会不会太假？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它的定位是“预演”，不是替代真实沟通。反复练习可以把最紧张的那句话说得顺一点，也更容易听出自己表达里的含糊之处。多数用户的反馈是：练过之后再开口，至少不会卡在第一句。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每天需要花很长时间吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>三分钟也可以。睡前三件小事、一句吐槽、一段告白预演，都能单独成篇。我们更希望它像写日记那样轻，而不是变成又一个需要打卡完成的任务。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true">心</span>心动日记ai聊天</a>
+        <p>一个把日记本与对话结合起来的AI情感陪伴工具。愿你在任何需要说话的夜晚，都有回应。</p>
+      </div>
+      <div>
+        <h4>功能</h4>
+        <ul>
+          <li><a href="#features">情绪倾听模式</a></li>
+          <li><a href="#features">日记自动成篇</a></li>
+          <li><a href="#scenes">对话模拟练习</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>场景</h4>
+        <ul>
+          <li><a href="#scenes">告白预演</a></li>
+          <li><a href="#scenes">失眠陪伴</a></li>
+          <li><a href="#scenes">职场沟通</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#story">陪伴故事</a></li>
+          <li><a href="#steps">使用方式</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 心动日记ai聊天 · 让每一次倾诉都有回应</span>
+      <span>AI情感陪伴 · 治愈系情感对话助手 · 内容更新于 2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  function closeNav(){ navLinks.classList.remove('show'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('show');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){ if(e.target.tagName === 'A') closeNav(); });
+  document.addEventListener('click', function(e){
+    if(!navLinks.contains(e.target) && !burger.contains(e.target)) closeNav();
+  });
+  window.addEventListener('resize', function(){ if(window.innerWidth > 768) closeNav(); });
+
+  /* 导航锚点高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = location.href;
+    function done(){ showToast('体验链接已复制，快发给想聊的人吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('copyLink2').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'心动日记ai聊天', text:'把心事说给它听，让每一次倾诉都有回应。', url:location.href})
+        .catch(function(){ showToast('已取消分享，也可以复制链接发给朋友'); });
+    }else{
+      showToast('长按页面地址即可分享给好友');
+    }
+  });
+
+  /* 场景筛选 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var sceneItems = Array.prototype.slice.call(document.querySelectorAll('.scene'));
+  var sceneGrid = document.getElementById('sceneGrid');
+  var emptyNote = document.createElement('p');
+  emptyNote.className = 'empty-note';
+  emptyNote.textContent = '这个方向暂时没有可选场景，换一个试试看。';
+  emptyNote.style.display = 'none';
+  sceneGrid.appendChild(emptyNote);
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      var shown = 0;
+      sceneItems.forEach(function(item){
+        var match = (f === 'all' || item.getAttribute('data-cat') === f);
+        item.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyNote.style.display = shown ? 'none' : 'block';
+      showToast(f === 'all' ? '已显示全部场景' : '已筛选：' + btn.textContent);
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var cur = parseInt(btn.getAttribute('data-likes'), 10);
+      var on = btn.classList.toggle('on');
+      var next = on ? cur + 1 : cur;
+      btn.setAttribute('data-likes', String(next));
+      num.textContent = String(next);
+      btn.querySelector('span[aria-hidden]').textContent = on ? '♥' : '♡';
+      showToast(on ? '已为这个场景点赞' : '已取消点赞');
+    });
+  });
+
+  /* 用户心声收藏切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★' : '☆';
+      showToast(on ? '已收藏 ' + btn.getAttribute('data-name') + ' 的心声' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        document.querySelectorAll('.faq-item').forEach(function(other){
+          if(other !== item && other.classList.contains('open')){
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          }
+        });
+      }
+    });
+  });
+
+  /* 模拟对话输入 */
+  var chatForm = document.getElementById('chatForm');
+  var chatInput = document.getElementById('chatInput');
+  var chatBody = document.getElementById('chatBody');
+  var replies = [
+    '我在听，慢慢说，不着急。',
+    '这句话我记下了。它是不是比想象中更需要被说出口？',
+    '谢谢你愿意告诉我。现在的你，更想要一个拥抱，还是想要一句建议？',
+    '听起来你已经在努力了。要不要先停几分钟，喝口水再继续想？',
+    '我把它写进今天的日记里了。明天回头看，也许会有点不一样。'
+  ];
+  var replyIdx = 0;
+  chatForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text = chatInput.value.trim();
+    if(!text){ showToast('先写点什么，我才能回应你'); chatInput.focus(); return; }
+    var me = document.createElement('div');
+    me.className = 'bubble me';
+    me.textContent = text;
+    chatBody.appendChild(me);
+    chatInput.value = '';
+    var typing = document.createElement('div');
+    typing.className = 'bubble them';
+    typing.textContent = '……';
+    chatBody.appendChild(typing);
+    setTimeout(function(){
+      typing.textContent = replies[replyIdx % replies.length];
+      replyIdx++;
+      chatBody.scrollTop = chatBody.scrollHeight;
+    }, 620);
+    chatBody.scrollTop = chatBody.scrollHeight;
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
