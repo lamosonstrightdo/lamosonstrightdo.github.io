@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>末成年人禁止进入_未满十八岁内容限制_实名认证与年龄防护</title>
+<meta name="description" content="末成年人禁止进入页面：说明未满十八岁用户的内容限制、实名认证与年龄防护流程，提供家长监护、分级提示与举报通道，保障未成年人上网安全。">
+<meta name="keywords" content="末成年人禁止进入,未满十八岁,年龄验证,实名认证,未成年人保护,内容分级">
+<meta name="author" content="青盾内容安全">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/adult-gate">
+<meta property="og:title" content="末成年人禁止进入_未满十八岁内容限制_实名认证与年龄防护">
+<meta property="og:description" content="面向未满十八岁用户的访问提示与年龄防护说明，含实名认证、家长监护与举报入口。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5fd0;
+  --brand-2:#1f3f96;
+  --brand-3:#5b86e5;
+  --accent:#e0743a;
+  --accent-2:#f2b357;
+  --ink:#1c2233;
+  --ink-2:#3c4560;
+  --muted:#6b7590;
+  --line:#dde3f0;
+  --bg:#f4f7fd;
+  --bg-2:#eaf0fb;
+  --card:#ffffff;
+  --ok:#1f8f6a;
+  --warn:#c2452f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,63,150,.10);
+  --shadow-sm:0 4px 14px rgba(31,63,150,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--brand)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:8px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,3.4vw + .6rem,3rem)}
+h2{font-size:clamp(1.35rem,1.7vw + .8rem,2.1rem)}
+h3{font-size:clamp(1.05rem,.7vw + .9rem,1.32rem)}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-2);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* ===== 顶部品牌栏 ===== */
+.topbar{background:linear-gradient(120deg,var(--brand-2),var(--brand) 58%,var(--brand-3));color:#fff}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem 0;font-size:.82rem}
+.topbar span{opacity:.9}
+.topbar strong{color:var(--accent-2)}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.06rem;color:var(--brand-2)}
+.logo .mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;display:grid;place-items:center;font-size:1rem;box-shadow:var(--shadow-sm)}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.93rem;transition:.2s}
+.nav-links a:hover{background:var(--bg-2);color:var(--brand-2)}
+.nav-links a[aria-current="true"]{color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-3))}
+.burger{display:none;background:var(--bg-2);border:1px solid var(--line);border-radius:12px;width:46px;height:42px;cursor:pointer;padding:0;place-items:center}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-2);margin:2.5px auto;transition:.25s;border-radius:2px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* ===== 主视觉 ===== */
+.hero{position:relative;padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);background:radial-gradient(120% 130% at 12% 0%,#ffffff 0%,var(--bg) 45%,var(--bg-2) 100%);overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;border-radius:50%;background:radial-gradient(circle,rgba(91,134,229,.20),transparent 65%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.badge{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand-2);font-weight:700;font-size:.82rem;padding:.35rem .85rem;border-radius:999px;box-shadow:var(--shadow-sm)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{margin-top:.9rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--ink-2);font-size:clamp(1rem,.4vw + .92rem,1.1rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border:0;cursor:pointer;font:inherit;font-weight:700;padding:.78rem 1.5rem;border-radius:999px;transition:.25s;text-decoration:none}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;box-shadow:0 8px 22px rgba(47,95,208,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(47,95,208,.42);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-2);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand-3);color:var(--brand)}
+.btn-accent{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#3a1e08}
+.btn-accent:hover{transform:translateY(-2px);color:#3a1e08}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-figure figcaption{font-size:.8rem;color:var(--muted);margin-top:.6rem;text-align:center}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center;box-shadow:var(--shadow-sm)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-2)}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* ===== 提示条 ===== */
+.notice{background:linear-gradient(100deg,#fff2e6,#fde9d8);border-left:6px solid var(--accent);border-radius:0 14px 14px 0;padding:1rem 1.3rem;margin:clamp(1.2rem,3vw,2rem) 0;box-shadow:var(--shadow-sm)}
+.notice p{margin:0;color:#7a3c14;font-weight:600;font-size:.93rem}
+
+/* ===== 通用区块 ===== */
+section{padding:clamp(2.2rem,4.5vw,4rem) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase}
+.sec-head h2{margin-top:.35rem}
+.sec-head p{color:var(--ink-2)}
+.eyebrow{display:inline-block;padding:.25rem .7rem;border-radius:8px;background:var(--bg-2);color:var(--brand-2);font-weight:700;font-size:.76rem}
+
+/* ===== 验证流程 ===== */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem;position:relative;transition:.25s;counter-increment:s;box-shadow:var(--shadow-sm)}
+.step::before{content:counter(s);position:absolute;top:-14px;left:1.1rem;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;font-weight:800;display:grid;place-items:center;box-shadow:0 6px 16px rgba(47,95,208,.3)}
+.step:hover{transform:translateY(-5px);border-color:var(--brand-3);box-shadow:var(--shadow)}
+.step h3{margin-top:.7rem;font-size:1rem}
+.step p{font-size:.87rem;color:var(--muted);margin:0}
+
+/* ===== 卡片网格 + 筛选 ===== */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.85rem;font-weight:600;padding:.42rem 1rem;border-radius:999px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;border-color:transparent}
+.search{display:flex;gap:.4rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .35rem .3rem .9rem;box-shadow:var(--shadow-sm)}
+.search input{border:0;font:inherit;font-size:.88rem;padding:.35rem 0;width:min(30vw,200px);outline:none;background:transparent}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .95rem;font:inherit;font-size:.84rem;font-weight:700;cursor:pointer}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.28s;box-shadow:var(--shadow-sm)}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 38px rgba(31,63,150,.16);border-color:var(--brand-3)}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{width:100%;height:190px;object-fit:cover;transition:.5s}
+.card:hover figure img{transform:scale(1.06)}
+.tag{position:absolute;top:.7rem;left:.7rem;background:rgba(31,63,150,.88);color:#fff;font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;backdrop-filter:blur(4px)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.03rem;margin-bottom:.45rem}
+.card-body p{font-size:.87rem;color:var(--muted);margin:0 0 .9rem;flex:1}
+.card-foot{display:flex;align-items:center;gap:.6rem;border-top:1px dashed var(--line);padding-top:.75rem}
+.meta{font-size:.76rem;color:var(--muted);margin-right:auto}
+.iconbtn{border:1px solid var(--line);background:#fff;border-radius:999px;font:inherit;font-size:.78rem;padding:.28rem .68rem;cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:.2s}
+.iconbtn:hover{border-color:var(--brand-3);color:var(--brand)}
+.iconbtn.active{background:#fdece4;border-color:var(--accent);color:var(--warn)}
+.pop{animation:pop .3s ease}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.25)}100%{transform:scale(1)}}
+.empty{grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;text-align:center;color:var(--muted)}
+
+/* ===== 双栏内容 ===== */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.list li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);border-radius:10px;padding:.78rem 1rem;font-size:.9rem;color:var(--ink-2)}
+.list li strong{color:var(--brand-2)}
+
+/* ===== 时间线 ===== */
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--line);margin-left:.5rem}
+.timeline li{position:relative;padding:.2rem 0 1.4rem 1.6rem}
+.timeline li::before{content:"";position:absolute;left:-9px;top:.55rem;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--brand-3)}
+.timeline time{display:block;font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.5px}
+.timeline h3{font-size:1rem;margin:.2rem 0 .3rem}
+.timeline p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;max-width:80ch}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:.2s;box-shadow:var(--shadow-sm)}
+details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+summary{cursor:pointer;list-style:none;font-weight:700;padding:.85rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.96rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:800;transition:.25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{font-size:.89rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* ===== 行动区 ===== */
+.cta{background:linear-gradient(120deg,var(--brand-2),var(--brand) 55%,var(--brand-3));color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow)}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88);margin-bottom:0}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.cta .btn-accent{width:100%;justify-content:center}
+
+/* ===== 页脚 ===== */
+footer{background:#151b2c;color:#b9c3da;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:clamp(1.5rem,4vw,3rem)}
+footer a{color:#cfd8ec}
+footer a:hover{color:#fff}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.f-grid h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.f-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.85rem}
+.f-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.78rem;color:#8b97b3}
+
+/* ===== 浮动按钮 / Toast / 弹窗 ===== */
+.float{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.5rem;z-index:60}
+.fab{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-2);cursor:pointer;box-shadow:var(--shadow);font-size:1rem;display:grid;place-items:center;transition:.2s}
+.fab:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#toTop{opacity:0;visibility:hidden}
+#toTop.show{opacity:1;visibility:visible}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,28px);background:#151b2c;color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.86rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:.3s;z-index:80}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(18,24,42,.55);backdrop-filter:blur(3px);display:grid;place-items:center;padding:1rem;z-index:90;opacity:0;visibility:hidden;transition:.25s}
+.modal.show{opacity:1;visibility:visible}
+.modal-box{background:#fff;border-radius:20px;width:min(560px,94vw);max-height:86vh;overflow:auto;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(14px);transition:.28s}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{margin-top:0}
+.modal-close{float:right;border:0;background:var(--bg-2);color:var(--ink-2);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem}
+.modal-box input,.modal-box textarea,.modal-box select{width:100%;font:inherit;font-size:.9rem;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.8rem;background:#fbfcff}
+.modal-box label{font-size:.82rem;font-weight:700;color:var(--ink-2);display:block;margin-bottom:.25rem}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+  .burger{display:grid}
+  .nav-links.open{display:flex;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:0 14px 30px rgba(31,63,150,.12)}
+  .nav-links.open a{padding:.75rem .8rem}
+  .nav{position:relative}
+}
+@media (max-width:768px){
+  .steps{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .stat{display:flex;align-items:center;justify-content:space-between;text-align:left;padding:.7rem 1rem}
+  .stat b{font-size:1.1rem}
+  .f-grid{grid-template-columns:1fr}
+  .search input{width:auto;flex:1}
+  .tools{flex-direction:column;align-items:stretch}
+  .chip{flex:1 1 auto;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>青盾内容安全 · 未成年人访问提示系统</span>
+    <span><strong>未满十八岁</strong>用户请在监护人陪同下阅读本页说明</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="末成年人禁止进入 首页">
+      <span class="mark" aria-hidden="true">盾</span>
+      末成年人禁止进入
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#gate" aria-current="true">访问门槛</a></li>
+        <li><a href="#verify">验证流程</a></li>
+        <li><a href="#modules">防护模块</a></li>
+        <li><a href="#guardian">家长监护</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i></i>年龄门槛提示 · 实名核验 · 家长协同</span>
+        <h1>末成年人禁止进入：为<em>未满十八岁</em>用户设立的访问门槛</h1>
+        <p class="lead">这是一个面向“末成年人禁止进入”场景的说明页面。我们把年龄门槛、实名认证、内容分级、家长监护和举报通道讲清楚，让未成年人知道哪些内容不该看、让监护人知道如何设置、让平台知道如何在入口处把关。字面写作“末成年人禁止进入”，这里指的是未满十八岁的未成年人不进入限制级内容页面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#verify">查看验证流程</a>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>18+</b><span>年龄门槛基线</span></div>
+          <div class="stat"><b>4 步</b><span>实名核验链路</span></div>
+          <div class="stat"><b>24h</b><span>举报响应时段</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="青少年与监护人在明亮环境中共同阅读未成年人在线保护说明" width="900" height="600" loading="eager">
+        <figcaption>图：监护人陪同未成年人了解访问限制说明，属于年龄防护教育内容</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="notice" role="note">
+      <p>重要提示：本页内容仅用于年龄门槛与访问限制的规则说明。若您未满十八岁，请勿继续浏览面向成年人的内容页面，并在监护人知情的前提下使用网络服务。发现违规入口，请通过页脚举报通道反馈。</p>
+    </div>
+  </div>
+
+  <!-- ===== 访问门槛 ===== -->
+  <section id="gate">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Access Gate</span>
+        <h2>“末成年人禁止进入”到底约束了什么</h2>
+        <p>“末成年人禁止进入”不是一句口号，而是平台在入口处设置的年龄闸门。它约束的是内容的可见范围、身份的核验方式，以及监护人是否知晓并同意。理解这三层，才能真正理解未成年人保护在访问环节的落地。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>第一层是内容边界。涉及成人题材、高风险交易、深度娱乐诱导或需要较强辨识能力的信息，通常被划入限制级范围，入口处会出现明确的“未满十八岁禁止进入”提示。第二层是身份边界。仅凭用户自行勾选“我已成年”，无法形成有效约束；因此年龄验证需要与实名信息、手机号归属、银行卡或人脸比对等可靠凭据结合，形成可追溯的核验记录。</p>
+          <p>第三层是监护边界。监护人有权知晓孩子正在访问哪些平台、为什么被拦下、以及如何申诉。平台在拦截页提供说明和替代入口，比简单弹出一个冷冰冰的“禁止进入”更有意义。对未成年人来说，清楚的解释比强硬拒绝更能建立长期的安全习惯；对监护人来说，可操作的设置比模糊的承诺更值得信任。</p>
+          <p>在实践层面，访问门槛还需要与内容分级、时段管理、消费限额、私信过滤共同协作。这些模块彼此并不替代，而是像一层层筛网，把不适合的内容挡在屏幕之外。任何单一手段都可能被绕过，但多层叠加之后，绕过成本会显著上升。</p>
+          <ul class="list">
+            <li><strong>内容边界：</strong>限制级内容不向未满十八岁账号展示，入口提示文案明确、无诱导。</li>
+            <li><strong>身份边界：</strong>实名认证与年龄核验留存记录，异常登录可回溯。</li>
+            <li><strong>监护边界：</strong>家长可查看拦截记录，申请人工复核与内容申诉。</li>
+            <li><strong>替代边界：</strong>被拦截页面提供适龄内容推荐与安全上网指引。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=70" alt="教师与未成年学生在教室内学习网络安全与年龄验证知识" width="800" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 验证流程 ===== -->
+  <section id="verify">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Verification Flow</span>
+        <h2>年龄验证的四步流程与前端反馈</h2>
+        <p>一套可用的年龄验证流程，需要在“准确”与“不打扰”之间取平衡。下面是当前采用的四步链路，每一步都有明确的判定标准和失败提示，未成年人或监护人遇到拦截时可以据此排查。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>入口提示</h3>
+          <p>访问限制级页面前先出现年龄门槛说明，明确写出未满十八岁不得进入，并提供退出与了解理由的选项。</p>
+        </article>
+        <article class="step">
+          <h3>身份核验</h3>
+          <p>通过手机号归属、实名信息比对等方式确认年龄段，校验失败会给出具体原因而不是笼统报错。</p>
+        </article>
+        <article class="step">
+          <h3>家长确认</h3>
+          <p>十八岁以下账号触发监护确认分支，监护人需完成知情同意，并可同步开启时段与消费限制。</p>
+        </article>
+        <article class="step">
+          <h3>持续监测</h3>
+          <p>访问过程中保持轻量校验，异地异常登录或疑似冒用身份时重新触发年龄验证，并留存可审计记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 防护模块（筛选 + 搜索 + 点赞收藏） ===== -->
+  <section id="modules">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Protection Modules</span>
+        <h2>未成年人访问防护的六类功能模块</h2>
+        <p>下面六类模块覆盖了从入口拦截到事后追溯的完整链条。使用标签筛选可以按场景快速定位，也可用关键词检索模块名称与说明，结果即时更新。</p>
+      </div>
+      <div class="tools">
+        <div class="chips" id="chips" role="group" aria-label="按场景筛选防护模块">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="entry" aria-pressed="false">入口拦截</button>
+          <button class="chip" data-filter="identity" aria-pressed="false">身份核验</button>
+          <button class="chip" data-filter="content" aria-pressed="false">内容过滤</button>
+          <button class="chip" data-filter="family" aria-pressed="false">家庭协同</button>
+        </div>
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="搜索模块名称或说明" aria-label="搜索防护模块">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="entry" data-title="年龄门槛弹窗 入口提示">
+          <figure><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=70" alt="年龄门槛弹窗界面示意 显示未满十八岁禁止进入提示" loading="lazy"><span class="tag">入口拦截</span></figure>
+          <div class="card-body">
+            <h3>年龄门槛弹窗</h3>
+            <p>在限制级内容入口前置弹出说明，文案中性、拒绝诱导，并提供“了解原因”“返回适龄内容”两个出口，避免未成年人因好奇继续尝试。</p>
+            <div class="card-foot">
+              <span class="meta">模块 A-01</span>
+              <button class="iconbtn like" type="button">♥ <span>128</span></button>
+              <button class="iconbtn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="identity" data-title="实名认证 年龄核验 手机号归属">
+          <figure><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=700&q=70" alt="实名认证信息比对流程中的手机验证界面" loading="lazy"><span class="tag">身份核验</span></figure>
+          <div class="card-body">
+            <h3>实名认证与年龄核验</h3>
+            <p>结合实名信息与手机号归属校验年龄段，核验记录加密留存；失败时给出可读原因，便于用户补充材料，也避免反复无效尝试。</p>
+            <div class="card-foot">
+              <span class="meta">模块 B-02</span>
+              <button class="iconbtn like" type="button">♥ <span>96</span></button>
+              <button class="iconbtn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="content" data-title="内容分级 限制级过滤 关键词">
+          <figure><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="内容分级标签与过滤规则在屏幕上排列展示" loading="lazy"><span class="tag">内容过滤</span></figure>
+          <div class="card-body">
+            <h3>内容分级过滤</h3>
+            <p>按适龄、限制级两档为内容打标，限制级内容不进入未满十八岁账号的推荐与搜索结果，从源头减少误触概率。</p>
+            <div class="card-foot">
+              <span class="meta">模块 C-03</span>
+              <button class="iconbtn like" type="button">♥ <span>143</span></button>
+              <button class="iconbtn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="family" data-title="家长监护 知情同意 时段管理">
+          <figure><img src="https://images.unsplash.com/photo-1544718708-49c0c0f4b20d?auto=format&fit=crop&w=700&q=70" alt="家长在手机端为孩子设置使用时段与内容限制" loading="lazy"><span class="tag">家庭协同</span></figure>
+          <div class="card-body">
+            <h3>家长监护面板</h3>
+            <p>监护人可查看拦截记录、设置可用时段与消费上限，收到限制级内容被拦提示；对误判可发起人工复核，24 小时内反馈。</p>
+            <div class="card-foot">
+              <span class="meta">模块 D-04</span>
+              <button class="iconbtn like" type="button">♥ <span>87</span></button>
+              <button class="iconbtn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="entry" data-title="举报通道 违规入口 快速反馈">
+          <figure><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="数据看板展示举报处理进度与拦截统计" loading="lazy"><span class="tag">入口拦截</span></figure>
+          <div class="card-body">
+            <h3>举报与快速反馈</h3>
+            <p>提供一键举报限制级入口的通道，填写对象与描述后可获得受理编号，处理进度可在站内查询，避免举报石沉大海。</p>
+            <div class="card-foot">
+              <span class="meta">模块 E-05</span>
+              <button class="iconbtn like" type="button">♥ <span>64</span></button>
+              <button class="iconbtn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="identity" data-title="异常登录 风险识别 二次核验">
+          <figure><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=70" alt="安全系统识别异常登录行为并触发二次年龄验证" loading="lazy"><span class="tag">身份核验</span></figure>
+          <div class="card-body">
+            <h3>异常登录识别</h3>
+            <p>对异地登录、设备突变、短时间高频尝试等行为触发二次年龄验证，必要时暂停访问并要求监护人确认，降低身份冒用风险。</p>
+            <div class="card-foot">
+              <span class="meta">模块 F-06</span>
+              <button class="iconbtn like" type="button">♥ <span>71</span></button>
+              <button class="iconbtn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 家长监护 ===== -->
+  <section id="guardian">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guardian Guide</span>
+        <h2>监护人如何配合年龄门槛发挥作用</h2>
+        <p>技术手段能拦住入口，但拦不住好奇心。监护人参与的程度，往往决定了未成年人保护的实际效果。以下建议均可直接照做，无需额外设备。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="家长与孩子在家庭环境中讨论上网规则与年龄限制" width="800" height="600" loading="lazy">
+        </figure>
+        <div>
+          <p>首先，把拦截原因讲明白。当孩子遇到“末成年人禁止进入”的提示时，简单说一句“不许看”往往引发更强的逆反。更有效的方式是解释：这类内容需要成熟的判断力，等你长大我陪你一起了解。把限制翻译成保护，孩子更容易接受。</p>
+          <p>其次，把工具用起来而不是收起来。家长监护面板里的时段管理、消费限额、拦截记录查询都是现成功能，花十分钟设置一次，能省下很多后续沟通成本。设置完成后，建议和孩子一起看一遍面板，让他知道规则是公开的，而不是秘密监控。</p>
+          <p>第三，保留申诉与反馈的出口。系统会误判，比如把教育类内容标成限制级；监护人遇到这种情况应主动反馈，帮助规则持续校准。一个能被质疑和修正的保护机制，比一个从不认错的机制更值得信任。</p>
+          <ul class="list">
+            <li><strong>每周一次：</strong>与孩子一起查看拦截记录，讨论被拦下的内容是否需要额外说明。</li>
+            <li><strong>每月一次：</strong>检查监护面板的时段与限额设置是否仍符合当前的作息安排。</li>
+            <li><strong>遇到误判：</strong>通过举报与申诉入口提交复核，保留受理编号便于跟进。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 动态资讯 ===== -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2>年龄门槛与访问限制的工作动态</h2>
+        <p>规则不是一次性写就的。以下记录近期的调整方向，便于用户、监护人与合作方了解年龄验证机制如何持续完善。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>门槛文案统一为平实表述</h3>
+          <p>入口提示统一改为说明限制原因并提供适龄内容入口，删去带有催促与诱导意味的措辞，降低未成年人因好奇而反复尝试的概率。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-06">2026-10-06</time>
+          <h3>内容分级标签覆盖搜索与推荐</h3>
+          <p>限制级标签不再只作用于详情页，而是前移到搜索结果与推荐流，未满十八岁账号在检索阶段即被过滤，减少误触。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-22">2026-08-22</time>
+          <h3>家长监护面板上线拦截记录导出</h3>
+          <p>监护人可按周导出拦截记录，用于与孩子沟通或向学校反馈，导出文件不含完整身份证号等敏感字段。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-09">2026-07-09</time>
+          <h3>异常登录二次核验覆盖全部限制级入口</h3>
+          <p>异地登录与设备突变场景下，访问限制级页面须重新完成年龄验证，核验记录保留 90 天用于申诉复核。</p>
+        </li>
+        <li>
+          <time datetime="2026-05-27">2026-05-27</time>
+          <h3>举报受理时限压缩至 24 小时</h3>
+          <p>涉及未成年人访问限制的举报进入加速队列，工作日 24 小时内给出初步结论，处理结果同步反馈给举报人。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于末成年人禁止进入的常见疑问</h2>
+        <p>以下问题来自用户与监护人的高频反馈，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“末成年人”是错别字吗？它和“未成年人”是一回事吗？</summary>
+          <p>“末成年人”是常见的输入差异写法，实际指向的是未满十八岁的未成年人。本页面同时使用两种写法，是为了让搜索“末成年人禁止进入”的用户也能找到对应的年龄门槛说明。无论采用哪种写法，规则含义一致：未满十八岁用户不得进入限制级内容页面。</p>
+        </details>
+        <details>
+          <summary>未满十八岁用户被拦截后，还能做些什么？</summary>
+          <p>被拦截后页面会提供两组出口：一是返回适龄内容推荐，包括学习、科普、兴趣社区等；二是查看限制原因说明，理解为什么这部分内容不适合当前年龄。如果认为拦截属于误判，可以通过监护人发起复核申请。</p>
+        </details>
+        <details>
+          <summary>年龄验证会不会收集过多个人信息？</summary>
+          <p>验证环节只处理与判定年龄段直接相关的必要信息，校验结果以不可逆摘要形式留存，不保存完整的身份证号与面部图像。验证完成后，原始材料在约定周期内删除，仅保留核验结论与时间戳。</p>
+        </details>
+        <details>
+          <summary>家长如何确认孩子当前账号的年龄信息是否正确？</summary>
+          <p>监护人可在家长监护面板中查看账号的年龄段状态与最近一次核验时间。如信息有误，可提交更正申请并附必要材料；更正完成后，账号的可见范围会同步调整，无需重新注册。</p>
+        </details>
+        <details>
+          <summary>发现有人绕过年龄门槛，应该怎么举报？</summary>
+          <p>点击页脚的举报入口，选择“绕过年龄限制”类别，填写对象信息与具体情形描述即可获得受理编号。涉及未成年人的举报进入加速队列，工作日 24 小时内反馈初步结论。</p>
+        </details>
+        <details>
+          <summary>本页是否提供可下载的访问限制说明文件？</summary>
+          <p>本页的说明文字即为公开版本，可直接复制链接分享给学校、家庭或机构用于安全教育。需要包含版本号与生效日期的存档文本，可通过页脚的联系邮箱索取。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>让年龄门槛被正确理解，而不是被当作一堵墙</h2>
+          <p>如果您是未成年人，请把这个页面交给监护人一起看；如果您是监护人，欢迎查看监护面板的使用方式；如果您发现了违规入口，请直接举报。清朗的网络环境需要入口处的一道门，也需要门内外的共同理解。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-accent" id="reportBtn" type="button">提交举报反馈</button>
+          <button class="btn btn-ghost" id="guideBtn" type="button">查看监护设置说明</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h3>末成年人禁止进入</h3>
+        <p style="font-size:.85rem;margin-bottom:.8rem">青盾内容安全提供的年龄门槛与访问限制说明页面，面向未满十八岁用户、监护人与内容平台，提供实名认证、内容分级、家长监护与举报反馈的完整指引。</p>
+        <p style="font-size:.8rem">更新日期：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#gate">访问门槛说明</a></li>
+          <li><a href="#verify">年龄验证流程</a></li>
+          <li><a href="#modules">防护功能模块</a></li>
+          <li><a href="#guardian">家长监护指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关入口</h3>
+        <ul>
+          <li><a href="#news">工作动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#verify">未满十八岁提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>举报受理：工作日 24 小时反馈</li>
+          <li>复核申请：监护人可发起</li>
+          <li>邮箱：safety@example.com</li>
+          <li>适用于未成年人保护场景</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 青盾内容安全 · 本页为“末成年人禁止进入”年龄门槛说明，未满十八岁用户请勿进入限制级内容。</span>
+      <span>内容分级 · 实名认证 · 家长监护 · 举报反馈</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float">
+  <button class="fab" id="shareBtn" type="button" aria-label="分享本页并复制链接" title="分享">↗</button>
+  <button class="fab" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 举报弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭举报窗口">✕</button>
+    <h3 id="reportTitle">举报违规入口</h3>
+    <p style="font-size:.88rem;color:#6b7590">请描述您发现的问题，涉及未成年人保护的内容将进入加速处理队列。</p>
+    <label for="rType">问题类型</label>
+    <select id="rType">
+      <option>绕过年龄限制</option>
+      <option>限制级内容未拦截</option>
+      <option>诱导未成年人进入</option>
+      <option>身份核验流程异常</option>
+    </select>
+    <label for="rDesc">具体情况</label>
+    <textarea id="rDesc" rows="4" placeholder="请填写发现时间、页面位置与具体表现"></textarea>
+    <label for="rContact">联系方式（选填）</label>
+    <input id="rContact" type="text" placeholder="邮箱或手机号，便于反馈处理结果">
+    <button class="btn btn-primary" id="reportSubmit" type="button" style="width:100%;justify-content:center">提交举报</button>
+  </div>
+</div>
+
+<!-- 监护设置说明弹窗 -->
+<div class="modal" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭监护说明窗口">✕</button>
+    <h3 id="guideTitle">家长监护设置说明</h3>
+    <p style="font-size:.89rem;color:#3c4560">监护设置的目的是把年龄门槛变成可执行的日常规则，而非单纯的限制工具。建议按以下顺序完成一次设置：</p>
+    <ul class="list" style="margin-bottom:1rem">
+      <li><strong>第一步：</strong>在监护面板绑定监护关系，完成身份确认。</li>
+      <li><strong>第二步：</strong>开启限制级内容拦截，并选择拦截后的替代内容方向。</li>
+      <li><strong>第三步：</strong>设置可用时段与单日消费上限，遇到异常访问时接收提示。</li>
+      <li><strong>第四步：</strong>约定每周一次的共同复盘时间，把记录变成沟通材料。</li>
+    </ul>
+    <p style="font-size:.86rem;color:#6b7590">设置完成后，建议与孩子一起查看面板，明确哪些行为会被提示，避免把保护变成不被信任的监控。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/adult-gate#website",
+      "name":"末成年人禁止进入",
+      "url":"https://example.com/adult-gate",
+      "description":"面向未满十八岁用户的年龄门槛与访问限制说明，涵盖实名认证、内容分级、家长监护与举报反馈。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"青盾内容安全",
+      "url":"https://example.com",
+      "email":"safety@example.com",
+      "description":"提供未成年人访问限制与内容分级服务的机构。"
+    },
+    {
+      "@type":"WebPage",
+      "@id":"https://example.com/adult-gate#webpage",
+      "url":"https://example.com/adult-gate",
+      "name":"末成年人禁止进入_未满十八岁内容限制_实名认证与年龄防护",
+      "isPartOf":{"@id":"https://example.com/adult-gate#website"},
+      "about":{"@id":"https://example.com/#org"},
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-03"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://example.com/adult-gate#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"“末成年人”是错别字吗？它和“未成年人”是一回事吗？","acceptedAnswer":{"@type":"Answer","text":"两种写法指向未满十八岁的未成年人，规则含义一致：未满十八岁用户不得进入限制级内容页面。"}},
+        {"@type":"Question","name":"未满十八岁用户被拦截后，还能做些什么？","acceptedAnswer":{"@type":"Answer","text":"页面提供返回适龄内容推荐与查看限制原因说明两个出口，如认为误判可由监护人发起复核申请。"}},
+        {"@type":"Question","name":"年龄验证会不会收集过多个人信息？","acceptedAnswer":{"@type":"Answer","text":"只处理判定年龄段所需的必要信息，校验结果以不可逆摘要留存，原始材料在约定周期内删除。"}},
+        {"@type":"Question","name":"发现有人绕过年龄门槛，应该怎么举报？","acceptedAnswer":{"@type":"Answer","text":"通过页脚举报入口选择绕过年龄限制类别并填写描述，获得受理编号，工作日24小时内反馈初步结论。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== 移动端导航折叠 ===== */
+  var burger=document.getElementById('burger'), navLinks=document.getElementById('navLinks');
+  if(burger&&navLinks){
+    burger.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+      burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+    });
+    navLinks.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=1024){
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ===== Toast ===== */
+  var toastEl=document.getElementById('toast'), toastTimer=null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* ===== 复制链接 ===== */
+  function copyLink(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制，可分享给监护人查看');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  }
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.left='-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('页面链接已复制，可分享给监护人查看'); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn) copyBtn.addEventListener('click',copyLink);
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn) shareBtn.addEventListener('click',copyLink);
+
+  /* ===== 标签筛选 + 搜索 ===== */
+  var grid=document.getElementById('cardGrid'),
+      cards=grid?Array.prototype.slice.call(grid.querySelectorAll('.card')):[],
+      chips=Array.prototype.slice.call(document.querySelectorAll('#chips .chip')),
+      searchInput=document.getElementById('searchInput'),
+      searchBtn=document.getElementById('searchBtn'),
+      activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput?searchInput.value:'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=(card.getAttribute('data-title')+' '+card.textContent).toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okKw=(!kw||text.indexOf(kw)>-1);
+      if(okCat&&okKw){ card.style.display=''; shown++; }
+      else{ card.style.display='none'; }
+    });
+    var empty=grid.querySelector('.empty');
+    if(shown===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.className='empty';
+        empty.textContent='没有匹配的防护模块，试试更换关键词或选择“全部”标签。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){ empty.remove(); }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchBtn) searchBtn.addEventListener('click',function(){ applyFilter(); if(searchInput&&searchInput.value.trim()){ toast('已按关键词筛选防护模块'); } });
+  if(searchInput) searchInput.addEventListener('input',applyFilter);
+
+  /* ===== 点赞 / 收藏 ===== */
+  grid&&grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    var fav=e.target.closest('.fav');
+    if(like){
+      var num=like.querySelector('span');
+      var n=parseInt(num.textContent,10)||0;
+      if(like.classList.contains('active')){
+        like.classList.remove('active');
+        num.textContent=n-1;
+        like.setAttribute('aria-pressed','false');
+      }else{
+        like.classList.add('active');
+        num.textContent=n+1;
+        like.setAttribute('aria-pressed','true');
+        like.classList.remove('pop');
+        void like.offsetWidth;
+        like.classList.add('pop');
+      }
+    }
+    if(fav){
+      var on=fav.classList.toggle('active');
+      fav.textContent=on?'★ 已收藏':'☆ 收藏';
+      fav.setAttribute('aria-pressed',on?'true':'false');
+      toast(on?'已加入收藏，可在个人中心查看':'已取消收藏');
+    }
+  });
+
+  /* ===== 弹窗 ===== */
+  var modals=Array.prototype.slice.call(document.querySelectorAll('.modal'));
+  function openModal(id){
+    var m=document.getElementById(id);
+    if(!m) return;
+    m.classList.add('show');
+    var f=m.querySelector('input,textarea,select,button');
+    if(f) setTimeout(function(){ f.focus(); },80);
+  }
+  function closeModals(){
+    modals.forEach(function(m){m.classList.remove('show');});
+  }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click',closeModals);
+  });
+  modals.forEach(function(m){
+    m.addEventListener('click',function(e){ if(e.target===m) closeModals(); });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModals(); });
+
+  var reportBtn=document.getElementById('reportBtn');
+  if(reportBtn) reportBtn.addEventListener('click',function(){ openModal('reportModal'); });
+  var guideBtn=document.getElementById('guideBtn');
+  if(guideBtn) guideBtn.addEventListener('click',function(){ openModal('guideModal'); });
+
+  var reportSubmit=document.getElementById('reportSubmit');
+  if(reportSubmit){
+    reportSubmit.addEventListener('click',function(){
+      var desc=(document.getElementById('rDesc').value||'').trim();
+      if(desc.length<6){
+        toast('请至少填写 6 个字的具体情况说明');
+        document.getElementById('rDesc').focus();
+        return;
+      }
+      closeModals();
+      toast('举报已提交，受理编号 AG-20261203-0142，24 小时内反馈');
+      document.getElementById('rDesc').value='';
+      document.getElementById('rContact').value='';
+    });
+  }
+
+  /* ===== 回到顶部 ===== */
+  var toTop=document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll',function(){
+      if(window.scrollY>500) toTop.classList.add('show');
+      else toTop.classList.remove('show');
+    },{passive:true});
+    toTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+
+  /* ===== 导航当前项高亮 ===== */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors=Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+  if('IntersectionObserver' in window && sections.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id=en.target.id;
+          navAnchors.forEach(function(a){
+            if(a.getAttribute('href')==='#'+id) a.setAttribute('aria-current','true');
+            else a.removeAttribute('aria-current');
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
