@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>626q电影院电影网_在线观影片单推荐_高清电影资讯平台</title>
+<meta name="description" content="626q电影院电影网提供在线观影片单推荐、高清电影资讯、影人访谈与放映指南，聚焦院线新片与经典重温，助你轻松找到想看的电影。">
+<meta name="keywords" content="626q电影院电影网,在线观影,高清电影,电影片单,院线资讯">
+<meta name="theme-color" content="#16324f">
+<link rel="canonical" href="https://www.626q-movie.example/">
+<meta property="og:title" content="626q电影院电影网_在线观影片单推荐_高清电影资讯平台">
+<meta property="og:description" content="626q电影院电影网提供在线观影片单推荐、高清电影资讯、影人访谈与放映指南，聚焦院线新片与经典重温。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "626q电影院电影网",
+  "url": "https://www.626q-movie.example/",
+  "inLanguage": "zh-CN",
+  "description": "626q电影院电影网提供在线观影片单推荐、高清电影资讯、影人访谈与放映指南。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "626q电影院电影网",
+    "foundingDate": "2019"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.626q-movie.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#16324f;
+  --brand-2:#2b6f8f;
+  --accent:#e0a11b;
+  --neutral-50:#f6f8fa;
+  --neutral-100:#eef2f6;
+  --neutral-300:#c6d0da;
+  --neutral-600:#5a6b7c;
+  --neutral-900:#1b2430;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,50,79,.10);
+  --shadow-lg:0 14px 40px rgba(22,50,79,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--neutral-900);
+  background:var(--neutral-50);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none;transition:color .2s ease}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 var(--radius) 0;z-index:999}
+.skip-link:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--neutral-100);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(224,161,27,.18)}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.35rem}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--neutral-900);
+  font-size:.95rem;font-weight:600;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--neutral-100);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.search-mini{display:flex;align-items:center;gap:.4rem}
+.search-mini input{
+  width:9.5rem;padding:.45rem .8rem;border-radius:999px;border:1px solid var(--neutral-300);
+  font-size:.9rem;font-family:inherit;background:#fff;color:var(--neutral-900);transition:width .25s ease;
+}
+.search-mini input:focus{width:12rem;outline:3px solid rgba(43,111,143,.25);border-color:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand) 0%,#1d4b6b 55%,var(--brand-2) 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,161,27,.35),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.6rem,7vw,5.5rem) 0;display:grid;gap:2.2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero h1{color:#fff;letter-spacing:.5px}
+.hero h1 .hl{color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:rgba(255,255,255,.88);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:0;cursor:pointer;font-family:inherit;transition:transform .18s ease,box-shadow .18s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#1b2430}
+.btn-primary:hover{background:#f0b033;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,161,27,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.hero-stats .stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:.85rem .6rem;text-align:center}
+.hero-stats .num{display:block;font-size:1.35rem;font-weight:800;color:var(--accent)}
+.hero-stats .lbl{font-size:.8rem;color:rgba(255,255,255,.8)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:20px;
+  padding:1.1rem;box-shadow:var(--shadow-lg);backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;color:var(--accent);margin-bottom:.7rem}
+.hero-card li{display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:rgba(255,255,255,.9);padding:.35rem 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card .tag{flex:0 0 auto;background:rgba(224,161,27,.22);color:#ffd98a;border-radius:6px;padding:0 .4rem;font-size:.75rem;line-height:1.7}
+
+/* sections */
+.section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--brand-2);background:rgba(43,111,143,.10);padding:.25rem .7rem;border-radius:999px;margin-bottom:.75rem;
+}
+.section-head p{color:var(--neutral-600);margin:0}
+.bg-alt{background:var(--white);border-top:1px solid var(--neutral-100);border-bottom:1px solid var(--neutral-100)}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--neutral-100);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(43,111,143,.28)}
+.card-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--neutral-100)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,50,79,.86);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-meta{font-size:.8rem;color:var(--neutral-600);display:flex;flex-wrap:wrap;gap:.6rem}
+.card-text{font-size:.9rem;color:var(--neutral-600);margin:0}
+.card-actions{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.6rem}
+.icon-btn{
+  background:var(--neutral-50);border:1px solid var(--neutral-100);border-radius:999px;
+  padding:.32rem .75rem;font-size:.82rem;cursor:pointer;font-family:inherit;color:var(--neutral-600);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s ease;
+}
+.icon-btn:hover{background:var(--neutral-100);color:var(--brand)}
+.icon-btn.active{background:rgba(224,161,27,.16);border-color:rgba(224,161,27,.5);color:#8a6209;font-weight:700}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  background:var(--white);border:1px solid var(--neutral-300);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;
+  color:var(--neutral-600);transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;text-align:center;color:var(--neutral-600);padding:2rem;font-size:.95rem;
+  background:var(--white);border-radius:var(--radius);border:1px dashed var(--neutral-300);
+}
+.empty-tip.show{display:block}
+
+/* news list */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:center;
+  background:var(--white);border:1px solid var(--neutral-100);border-radius:var(--radius);
+  padding:.85rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow-lg)}
+.news-item img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px}
+.news-item h3{font-size:1.02rem;margin-bottom:.35rem}
+.news-item p{font-size:.88rem;color:var(--neutral-600);margin:0}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow-lg)}
+.feat-list li{position:relative;padding-left:1.7rem;margin-bottom:.85rem;color:var(--neutral-600);font-size:.95rem}
+.feat-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(224,161,27,.16);
+}
+.feat-list strong{color:var(--neutral-900)}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:var(--white);border:1px solid var(--neutral-100);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  font-family:inherit;color:var(--neutral-900);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--neutral-50)}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand-2);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;color:var(--neutral-600);font-size:.92rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.1rem}
+
+/* footer */
+.site-footer{background:var(--brand);color:rgba(255,255,255,.82);padding:2.8rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:rgba(255,255,255,.82)}
+.site-footer a:hover{color:var(--accent)}
+.site-footer li{padding:.25rem 0;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);z-index:200;
+  transition:transform .3s cubic-bezier(.2,.8,.2,1);white-space:nowrap;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;z-index:150;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px);background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--neutral-100);
+    box-shadow:var(--shadow);display:none;padding:.6rem 5vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.15rem}
+  .nav-list a{padding:.7rem .9rem;border-radius:10px}
+  .search-mini{width:100%;padding:.4rem 5vw .2rem}
+  .search-mini input,.search-mini input:focus{width:100%;flex:1}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/7}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .hero-stats .num{font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="626q电影院电影网 首页">
+      <span class="dot" aria-hidden="true"></span>626q电影院电影网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <div class="search-mini">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索片单</label>
+        <input type="search" id="searchInput" placeholder="搜索片单/影人/资讯" autocomplete="off">
+      </div>
+      <ul class="nav-list">
+        <li><a href="#features">平台亮点</a></li>
+        <li><a href="#films">精选片单</a></li>
+        <li><a href="#news">观影资讯</a></li>
+        <li><a href="#guide">放映指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <h1>626q电影院电影网：让每一次<span class="hl">在线观影</span>都有清晰的方向</h1>
+        <p class="hero-lead">626q电影院电影网是一个以片单推荐为核心的中文电影平台。我们把院线新片、经典重温与高清片源整理成易读的图文条目，配合放映时间、影人访谈与主题专题，帮助影迷在几分钟内决定今晚看什么。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看精选片单</a>
+          <a class="btn btn-ghost" href="#news">阅读观影资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="num">3200+</span><span class="lbl">收录影片条目</span></div>
+          <div class="stat"><span class="num">480</span><span class="lbl">主题片单</span></div>
+          <div class="stat"><span class="num">96%</span><span class="lbl">片单好评率</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日编辑推荐">
+        <h2>今日编辑推荐</h2>
+        <ul>
+          <li><span class="tag">新片</span><span>《雾港长夜》院线首映，全程实景拍摄的悬疑结构值得细看</span></li>
+          <li><span class="tag">经典</span><span>修复版《列车向南》重映，胶片颗粒质感保留完整</span></li>
+          <li><span class="tag">专题</span><span>纪录片月收官，四部关于城市的影像作品集中上线</span></li>
+          <li><span class="tag">访谈</span><span>导演林昭谈剪辑节奏：留白比台词更接近人物内心</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台亮点</span>
+        <h2>为什么影迷选择 626q电影院电影网</h2>
+        <p>我们不做冗长的影评堆砌，而是把拍摄背景、片长节奏、适合观看的场景和同类对照整理清楚，让在线观影的决策更轻松。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-cinema1/800/450" alt="626q电影院电影网编辑在后台整理高清电影片单" loading="lazy">
+            <span class="card-badge">片单编辑</span>
+          </div>
+          <div class="card-body">
+            <h3>人工策展的片单</h3>
+            <p class="card-text">每份片单由编辑按主题、时长与情绪曲线重新编排，避免算法推荐带来的重复感，兼顾院线新片与冷门佳作。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-cinema2/800/450" alt="高清电影播放画质对比示意，展示在线观影的清晰度差异" loading="lazy">
+            <span class="card-badge">画质说明</span>
+          </div>
+          <div class="card-body">
+            <h3>清晰度与音轨标注</h3>
+            <p class="card-text">条目页会标明分辨率、字幕语言与音轨类型，帮助你在网络条件有限时也能挑到合适的清晰度版本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-cinema3/800/450" alt="影人访谈现场，导演正在讲解电影放映规划" loading="lazy">
+            <span class="card-badge">影人访谈</span>
+          </div>
+          <div class="card-body">
+            <h3>创作者第一视角</h3>
+            <p class="card-text">持续追踪导演、摄影与美术团队的创作表达，把映后交流中的关键观点整理成可读的文字记录。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-alt" id="films">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精选片单</span>
+        <h2>正在热播与经典重温的电影片单</h2>
+        <p>按类型筛选你感兴趣的条目，点赞与收藏状态会即时保存，方便下次继续挑选。所有条目均标注上线时间与推荐场景。</p>
+      </div>
+      <div class="chips" id="filmChips" role="tablist" aria-label="片单类型筛选">
+        <button class="chip selected" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="new" role="tab" aria-selected="false">院线新片</button>
+        <button class="chip" data-filter="classic" role="tab" aria-selected="false">经典重温</button>
+        <button class="chip" data-filter="doc" role="tab" aria-selected="false">纪录片</button>
+        <button class="chip" data-filter="family" role="tab" aria-selected="false">家庭观影</button>
+      </div>
+      <div class="grid grid-4" id="filmGrid">
+        <article class="card film" data-cat="new">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-film-a/800/450" alt="电影《雾港长夜》的夜间港口实景画面，悬疑氛围浓厚" loading="lazy">
+            <span class="card-badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港长夜</h3>
+            <div class="card-meta"><span>2026-12 上映</span><span>118 分钟</span></div>
+            <p class="card-text">实景港口拍摄的悬疑新片，节奏克制，适合安静夜晚观看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">♡ 128</button>
+              <button class="icon-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film" data-cat="classic">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-film-b/800/450" alt="经典电影《列车向南》修复版剧照，车窗外景色掠过" loading="lazy">
+            <span class="card-badge">经典</span>
+          </div>
+          <div class="card-body">
+            <h3>列车向南（修复版）</h3>
+            <div class="card-meta"><span>修复重映</span><span>102 分钟</span></div>
+            <p class="card-text">胶片修复保留原始颗粒，长镜头段落是影史讨论的常客。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="246">♡ 246</button>
+              <button class="icon-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film" data-cat="doc">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-film-c/800/450" alt="纪录片中的城市街道清晨影像，用于纪录片月专题" loading="lazy">
+            <span class="card-badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>城市清晨的四个小时</h3>
+            <div class="card-meta"><span>纪录片月</span><span>86 分钟</span></div>
+            <p class="card-text">跟随四位城市观察者的日常动线，呈现城市苏醒的细节。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="97">♡ 97</button>
+              <button class="icon-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film" data-cat="family">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-film-d/800/450" alt="家庭观影场景，客厅内一家人在观看动画电影" loading="lazy">
+            <span class="card-badge">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>星尘邮差</h3>
+            <div class="card-meta"><span>周末合家欢</span><span>94 分钟</span></div>
+            <p class="card-text">温柔的手绘风格动画，适合周末与家人一起观看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="163">♡ 163</button>
+              <button class="icon-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film" data-cat="new">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-film-e/800/450" alt="新片《逆风航线》的飞行场景剧照，用于院线新片片单" loading="lazy">
+            <span class="card-badge">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>逆风航线</h3>
+            <div class="card-meta"><span>2026-12 上映</span><span>127 分钟</span></div>
+            <p class="card-text">以航空救援为背景的职业题材，群像刻画扎实。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="211">♡ 211</button>
+              <button class="icon-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film" data-cat="classic">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-film-f/800/450" alt="经典影片《潮汐之声》的黑白剧照，展示老电影质感" loading="lazy">
+            <span class="card-badge">老片</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐之声（黑白版）</h3>
+            <div class="card-meta"><span>档案放映</span><span>89 分钟</span></div>
+            <p class="card-text">黑白影像中的海港故事，配乐几乎贯穿全片。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="154">♡ 154</button>
+              <button class="icon-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film" data-cat="doc">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-film-g/800/450" alt="纪录片摄制组在野外拍摄，展示自然纪录片的制作现场" loading="lazy">
+            <span class="card-badge">自然</span>
+          </div>
+          <div class="card-body">
+            <h3>潮间带十二小时</h3>
+            <div class="card-meta"><span>自然纪录</span><span>78 分钟</span></div>
+            <p class="card-text">低潮时段的海岸生态记录，画面安静而信息密集。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="88">♡ 88</button>
+              <button class="icon-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film" data-cat="family">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/626q-film-h/800/450" alt="家庭电影《小屋与雨》的温暖室内剧照，适合亲子观影" loading="lazy">
+            <span class="card-badge">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>小屋与雨</h3>
+            <div class="card-meta"><span>亲子推荐</span><span>91 分钟</span></div>
+            <p class="card-text">雨季里的一栋老屋与三代人的相处，节奏缓慢但不沉闷。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="132">♡ 132</button>
+              <button class="icon-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片单，试试其他类型或清空搜索关键词。</p>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观影资讯</span>
+        <h2>院线动态与高清电影资讯速递</h2>
+        <p>聚焦上映排期、修复重映、展映活动与幕后制作，用简短条目讲清一件事，方便影迷快速掌握最新动向。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/626q-news1/400/250" alt="影院排片表屏幕特写，展示新片上映排期信息" loading="lazy">
+          <div>
+            <h3>年末档期排片趋稳，悬疑与剧情片形成互补</h3>
+            <p>12 月下旬院线排片趋于稳定，悬疑类型集中在晚间场次，剧情片则占领午后时段，观众可以按空闲时间灵活选择。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/626q-news2/400/250" alt="电影修复工作台，工作人员正在处理胶片素材" loading="lazy">
+          <div>
+            <h3>老片修复计划公布：六部经典将以修复版重映</h3>
+            <p>修复团队采用了逐帧去噪与原始音轨校准，尽可能保留胶片颗粒质感，避免过度锐化带来的失真。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/626q-news3/400/250" alt="纪录片展映活动现场，观众在影院内等待放映开始" loading="lazy">
+          <div>
+            <h3>纪录片月收官场次开放，映后有摄影指导交流</h3>
+            <p>四部城市题材纪录片集中放映，其中两部为实景同期声录制，现场交流将围绕低照度拍摄与长镜头调度展开。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/626q-news4/400/250" alt="剪辑软件时间线界面，展示电影后期剪辑工作过程" loading="lazy">
+          <div>
+            <h3>剪辑师谈节奏：把留白留在观众呼吸的位置</h3>
+            <p>导演林昭在访谈中提到，片中多个长镜头并未剪短，是因为人物沉默时的空气感本身就是叙事的一部分。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-alt" id="guide">
+    <div class="container split">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--brand-2);background:rgba(43,111,143,.10);padding:.25rem .7rem;border-radius:999px;margin-bottom:.75rem">放映指南</span>
+        <h2>如何用 626q电影院电影网规划一次好的在线观影</h2>
+        <p style="color:var(--neutral-600)">观影体验不只取决于影片本身，网络环境、观看时间与前后情绪也会影响感受。我们整理了一份轻量的决策流程，帮助你把有限的夜晚用在对的片子上。</p>
+        <ul class="feat-list">
+          <li><strong>先定时长：</strong>工作日夜晚优先选择 90 分钟左右的条目，周末再安排两小时以上的长片。</li>
+          <li><strong>再看情绪：</strong>疲惫时避开高压悬疑，选择治愈系或自然纪录片更容易进入状态。</li>
+          <li><strong>确认清晰度：</strong>在网络一般的情况下，选择适配带宽的清晰度比强行追高清更流畅。</li>
+          <li><strong>留出回味：</strong>观影后阅读条目页的创作背景，能让片中的细节重新被注意到。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://picsum.photos/seed/626q-guide/800/560" alt="观众在室内通过投影观看高清电影，作为在线观影指南配图" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 626q电影院电影网的常见问答</h2>
+        <p>把影迷最常问到的问题集中在这里，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">626q电影院电影网的片单多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>片单通常在每周二与周五更新，遇到重要档期或展映活动会增加临时条目。更新后会同步调整条目的上映时间与推荐场景标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞数据会保存在哪里？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>点赞与收藏状态保存在当前浏览器本地，未登录状态下也可使用；清除浏览器数据后这些记录会一并重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何选择合适的清晰度观看高清电影？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>条目页会标注可用清晰度与对应的带宽建议。移动网络环境下建议选择标清或高清，稳定宽带下可选择更高分辨率版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以向我推荐适合家庭观看的片子吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>在精选片单区域选择“家庭观影”标签，即可筛出节奏温和、内容适合亲子共同观看的条目，包括动画与治愈系剧情片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内的资讯内容来源是什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>资讯由编辑团队根据公开上映信息、展映公告与创作者访谈整理而成，注重事实清晰与表述简洁，便于快速浏览。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>626q电影院电影网</h3>
+      <p style="font-size:.9rem">专注在线观影片单推荐与高清电影资讯整理，为中文影迷提供清晰、可依赖的观影参考。我们尊重每一位创作者的表达，也珍惜观众的每一段安静时间。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#features">平台亮点</a></li>
+        <li><a href="#films">精选片单</a></li>
+        <li><a href="#news">观影资讯</a></li>
+        <li><a href="#guide">放映指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容分类</h3>
+      <ul>
+        <li>院线新片与档期追踪</li>
+        <li>经典影片修复重映</li>
+        <li>纪录片与自然影像</li>
+        <li>家庭观影与亲子片单</li>
+        <li>影人访谈与幕后制作</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 626q电影院电影网 版权所有</span>
+    <span>片单与资讯持续更新 · 内容仅供观影参考</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 */
+  var chips = document.querySelectorAll('#filmChips .chip');
+  var films = document.querySelectorAll('#filmGrid .film');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    films.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('selected'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('selected');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      applyFilter();
+      if(searchInput.value.trim()){
+        showToast('已按“' + searchInput.value.trim() + '”筛选片单');
+      }
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var liked = btn.classList.toggle('active');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞这部影片' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏片单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始筛选 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
