@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91秀_潮流创意社区_灵感作品与创作者平台</title>
+<meta name="description" content="91秀是面向年轻人的潮流创意社区，汇聚时尚穿搭、街头摄影、原创设计与创作者专访，涵盖活动资讯、灵感合集与成员互动。">
+<meta name="keywords" content="91秀,潮流创意社区,时尚穿搭,街头摄影,原创设计,创作者平台">
+<meta name="author" content="91秀">
+<meta property="og:title" content="91秀_潮流创意社区_灵感作品与创作者平台">
+<meta property="og:description" content="91秀汇聚时尚穿搭、街头摄影与原创设计，打造年轻人喜爱的潮流创意社区。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-primary:#5a4bd6;
+  --c-primary-dark:#3d2fa8;
+  --c-accent:#00c2a8;
+  --c-ink:#1d1b2e;
+  --c-ink-2:#4a4664;
+  --c-line:#e2dff0;
+  --c-bg:#f6f5fc;
+  --c-card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(45,32,120,.08);
+  --shadow-hover:0 14px 38px rgba(45,32,120,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--c-bg);
+  color:var(--c-ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:68px;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--c-primary);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-accent));
+  display:inline-block;
+}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  font-size:.94rem;color:var(--c-ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eeecfa;color:var(--c-primary-dark);outline:none}
+.nav-toggle{
+  display:none;background:var(--c-primary);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .9rem;font-size:.92rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid #b9b0ff;outline-offset:2px}
+
+/* Hero */
+.hero{
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  background:
+    radial-gradient(60% 90% at 88% 8%,rgba(0,194,168,.16),transparent 60%),
+    radial-gradient(70% 90% at 6% 92%,rgba(90,75,214,.18),transparent 62%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.hero-text .tag{
+  display:inline-block;background:#eae7ff;color:var(--c-primary-dark);
+  font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;font-weight:600;
+}
+.hero-text p{color:var(--c-ink-2);font-size:clamp(.98rem,1.4vw,1.06rem);max-width:44rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--c-primary);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--c-primary-dark);transform:translateY(-2px);box-shadow:0 10px 24px rgba(90,75,214,.32);outline:none}
+.btn-ghost{background:#fff;color:var(--c-primary-dark);border-color:var(--c-line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--c-primary);transform:translateY(-2px);outline:none}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.05)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(29,27,46,.78);color:#fff;
+  padding:.4rem .9rem;border-radius:999px;font-size:.8rem;backdrop-filter:blur(6px);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);
+}
+.stats div{text-align:center}
+.stats strong{display:block;font-size:clamp(1.1rem,2.4vw,1.6rem);color:var(--c-primary)}
+.stats span{font-size:.82rem;color:var(--c-ink-2)}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head p{color:var(--c-ink-2)}
+.eyebrow{
+  font-size:.8rem;letter-spacing:2px;color:var(--c-accent);font-weight:700;
+  text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+
+/* Filter rows */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--c-line);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.86rem;color:var(--c-ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark)}
+.chip:focus-visible{outline:3px solid #b9b0ff;outline-offset:2px}
+.chip.active{background:var(--c-primary);color:#fff;border-color:var(--c-primary)}
+
+/* Cards */
+.card-grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fit,minmax(255px,1fr));
+}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfc9f2}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .6s ease}
+.card:hover .card-thumb img{transform:scale(1.07)}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-meta{font-size:.78rem;color:var(--c-accent);font-weight:600;letter-spacing:.5px}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{font-size:.9rem;color:var(--c-ink-2);margin:0}
+.card-actions{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;
+  border-top:1px dashed var(--c-line);
+}
+.action{
+  display:inline-flex;align-items:center;gap:.32rem;background:transparent;border:0;
+  font-size:.82rem;color:var(--c-ink-2);cursor:pointer;padding:.3rem .45rem;border-radius:8px;
+  transition:color .2s,background .2s;font-family:inherit;
+}
+.action:hover,.action:focus-visible{background:#f0eefc;color:var(--c-primary-dark);outline:none}
+.action.liked{color:#d93f6a;font-weight:600}
+.action.saved{color:var(--c-accent);font-weight:600}
+.card.hidden{display:none}
+
+/* Search */
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-box input{
+  flex:1 1 240px;padding:.75rem 1.1rem;border:1px solid var(--c-line);border-radius:999px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--c-ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--c-primary);box-shadow:0 0 0 4px rgba(90,75,214,.13)}
+.search-box button{padding:.75rem 1.6rem;border-radius:999px;border:0;background:var(--c-primary);color:#fff;font-weight:600;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:var(--c-primary-dark)}
+.empty-tip{display:none;color:var(--c-ink-2);font-size:.92rem;padding:.8rem 0}
+.empty-tip.show{display:block}
+
+/* Feature / story */
+.feature-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.feature-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.feature-figure img{aspect-ratio:3/2;object-fit:cover}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news-list li{
+  background:#fff;border:1px solid var(--c-line);border-radius:12px;padding:.9rem 1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;transition:border-color .2s,transform .2s;
+}
+.news-list li:hover{border-color:#cfc9f2;transform:translateX(4px)}
+.news-list time{font-size:.78rem;color:var(--c-accent);font-weight:600}
+.news-list span{font-size:.92rem;color:var(--c-ink-2)}
+
+/* Creator cards */
+.creator-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.creator{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.3rem;text-align:center;box-shadow:var(--shadow);transition:transform .26s,box-shadow .26s;
+}
+.creator:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.avatar{
+  width:74px;height:74px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid #ece9fb;
+}
+.creator h3{margin-bottom:.2rem;font-size:1rem}
+.creator .role{font-size:.8rem;color:var(--c-accent);font-weight:600;display:block;margin-bottom:.5rem}
+.creator p{font-size:.88rem;color:var(--c-ink-2);margin:0 0 .9rem}
+.creator-btns{display:flex;gap:.5rem;justify-content:center}
+.mini-btn{
+  font-size:.8rem;border:1px solid var(--c-line);background:#fff;color:var(--c-ink-2);
+  border-radius:999px;padding:.36rem .9rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--c-primary);color:var(--c-primary-dark)}
+.mini-btn.active{background:var(--c-accent);border-color:var(--c-accent);color:#fff}
+
+/* FAQ */
+.faq{max-width:840px;margin-inline:auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--c-ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--c-primary-dark)}
+.faq-q:focus-visible{outline:3px solid #b9b0ff;outline-offset:-3px}
+.faq-q .sign{color:var(--c-primary);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem}
+.faq-a p{font-size:.92rem;color:var(--c-ink-2);margin:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#3d2fa8,#5a4bd6 55%,#00a894);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:flex;gap:1.5rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{margin:0;opacity:.92;max-width:38rem;font-size:.95rem}
+.cta-band .btn{background:#fff;color:var(--c-primary-dark)}
+.cta-band .btn:hover{background:#eae7ff}
+
+/* Footer */
+.site-footer{background:#1d1b2e;color:#cfcae8;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr repeat(3,1fr)}
+.site-footer h3{color:#fff;font-size:.96rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;color:#a9a3c9}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9791b8;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d1b2e;color:#fff;padding:.72rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(29,27,46,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:110;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(20,12,60,.35);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-top:0}
+.modal p{font-size:.92rem;color:var(--c-ink-2)}
+.modal input{
+  width:100%;padding:.7rem 1rem;border:1px solid var(--c-line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;margin-bottom:1rem;
+}
+.modal input:focus{outline:none;border-color:var(--c-primary);box-shadow:0 0 0 4px rgba(90,75,214,.13)}
+.modal-btns{display:flex;gap:.7rem;justify-content:flex-end}
+.modal-btns .btn{padding:.6rem 1.2rem;font-size:.9rem}
+.btn-plain{background:#f0eefc;color:var(--c-ink-2)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--c-primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(90,75,214,.36);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px);background:var(--c-primary-dark)}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .feature-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--c-line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .6rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="91秀 首页">91秀</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">灵感作品</a></li>
+        <li><a href="#stories">潮流资讯</a></li>
+        <li><a href="#creators">创作者</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入91秀</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <span class="tag">潮流创意社区 · 灵感发生地</span>
+          <h1>91秀：把每个街头灵感，都变成值得被看见的作品</h1>
+          <p>91秀是一个面向年轻人的潮流创意社区，这里有真实的穿搭现场、街头摄影、原创设计与创作者手记。我们相信风格不是被定义的，而是被一次次尝试出来的。在91秀，你可以展示、交流，也能在互动中找到同频的伙伴。</p>
+          <div class="hero-cta">
+            <a href="#works" class="btn btn-primary">浏览热门灵感</a>
+            <a href="#join" class="btn btn-ghost">提交我的作品</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=70" alt="91秀社区成员在潮流市集展示原创穿搭与配饰" loading="eager" width="1000" height="750">
+          <figcaption class="hero-badge">本周精选 · 城市街头企划</figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div><strong>12.6万</strong><span>活跃创作者</span></div>
+        <div><strong>48万+</strong><span>灵感作品累计</span></div>
+        <div><strong>320</strong><span>线下主题活动</span></div>
+        <div><strong>96%</strong><span>成员满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Inspiration Works</span>
+        <h2>91秀灵感作品：用真实风格说明一切</h2>
+        <p>以下内容由91秀社区成员投稿并经过编辑整理，涵盖穿搭实验、街头影像与原创设计，你可以按分类筛选，也可以直接搜索关键词，找到当下最打动你的那一份灵感。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="穿搭" type="button">穿搭</button>
+        <button class="chip" data-filter="摄影" type="button">街头摄影</button>
+        <button class="chip" data-filter="设计" type="button">原创设计</button>
+        <button class="chip" data-filter="配饰" type="button">配饰</button>
+      </div>
+
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索作品标题或关键词，例如：复古、夜市、工装" aria-label="搜索91秀作品">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前没有匹配的作品，试试更换关键词或清空筛选。</p>
+
+      <div class="card-grid" id="workGrid">
+
+        <article class="card" data-cat="穿搭" data-title="旧牛仔工装夹克的二次改造">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=70" alt="成员在91秀展示改造后的旧牛仔工装夹克" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-meta">穿搭 · 二手改造</span>
+            <h3>旧牛仔工装夹克的二次改造</h3>
+            <p>把衣柜里的旧衣拆线、拼色、加补丁，用最低成本做出一件只属于你的外套。作者分享了三种缝合部位的细节处理方式。</p>
+            <div class="card-actions">
+              <button class="action like-btn" type="button" aria-label="点赞这篇作品">♥ <span class="num">128</span></button>
+              <button class="action save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="action copy-btn" type="button" data-url="#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="摄影" data-title="夜市霓虹下的高反差抓拍">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=700&q=70" alt="91秀街头摄影作品：夜市霓虹灯下的人物抓拍" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-meta">摄影 · 夜景</span>
+            <h3>夜市霓虹下的高反差抓拍</h3>
+            <p>低角度、慢快门、大面积色块，把夜市的喧闹压缩进一张画面。91秀摄影师记录了整晚的行走路线与参数选择。</p>
+            <div class="card-actions">
+              <button class="action like-btn" type="button" aria-label="点赞这篇作品">♥ <span class="num">214</span></button>
+              <button class="action save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="action copy-btn" type="button" data-url="#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="设计" data-title="亚克力徽章系列：城市符号计划">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=70" alt="91秀原创设计作品：亚克力徽章与城市符号周边" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-meta">设计 · 周边商品</span>
+            <h3>亚克力徽章系列：城市符号计划</h3>
+            <p>从公交站牌、路牌字体到老店招牌，设计师把它们缩成掌心大小，让城市记忆变成可以随身携带的符号。</p>
+            <div class="card-actions">
+              <button class="action like-btn" type="button" aria-label="点赞这篇作品">♥ <span class="num">96</span></button>
+              <button class="action save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="action copy-btn" type="button" data-url="#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="配饰" data-title="复古银饰叠戴与日常打理">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=700&q=70" alt="91秀成员分享复古银饰叠戴方法与日常保养" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-meta">配饰 · 银饰养护</span>
+            <h3>复古银饰叠戴与日常打理</h3>
+            <p>粗细搭配、材质碰撞、留白的比例感，作者用五组实拍拆解叠戴逻辑，并附上一套不伤饰品的清洁流程。</p>
+            <div class="card-actions">
+              <button class="action like-btn" type="button" aria-label="点赞这篇作品">♥ <span class="num">73</span></button>
+              <button class="action save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="action copy-btn" type="button" data-url="#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="穿搭" data-title="通勤也能有态度：三件单品的组合">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="91秀穿搭栏目：通勤场景下的三件单品组合示范" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-meta">穿搭 · 通勤</span>
+            <h3>通勤也能有态度：三件单品的组合</h3>
+            <p>一件廓形衬衫、一条直筒长裤、一双低帮球鞋，如何在不同工作日里做出七种变化？作者给出了完整搭配表。</p>
+            <div class="card-actions">
+              <button class="action like-btn" type="button" aria-label="点赞这篇作品">♥ <span class="num">305</span></button>
+              <button class="action save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="action copy-btn" type="button" data-url="#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="摄影" data-title="雨后街道的反光与留白构图">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=70" alt="91秀雨夜街拍：地面反光与留白构图的街头影像" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-meta">摄影 · 雨天</span>
+            <h3>雨后街道的反光与留白构图</h3>
+            <p>积水把天空倒过来，行人成了画面里唯一的动线。作者分享了在雨天街头等待合适身影出现的耐心与取景心得。</p>
+            <div class="card-actions">
+              <button class="action like-btn" type="button" aria-label="点赞这篇作品">♥ <span class="num">157</span></button>
+              <button class="action save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="action copy-btn" type="button" data-url="#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="reveal">
+    <div class="container">
+      <div class="feature-grid">
+        <div class="feature-figure">
+          <img src="https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?auto=format&fit=crop&w=900&q=70" alt="91秀潮流资讯：社区成员在展台前交流设计手稿" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <span class="eyebrow">Trend News</span>
+          <h2>潮流资讯与社区动态</h2>
+          <p>91秀每周整理行业里的新鲜事：新的材料工艺、正在流行的色彩方向、值得关注的独立设计单位，以及成员们亲身参与的活动现场。我们不做预言，只把正在发生的事讲清楚。</p>
+          <ul class="news-list">
+            <li><time datetime="2026-12-22">12月22日</time><span>91秀冬季线下市集落幕，四十二组创作者带来手工配饰与改造服装作品。</span></li>
+            <li><time datetime="2026-12-18">12月18日</time><span>社区发起「一周一色」挑战，本周主题色为灰紫，已有三百余位成员参与。</span></li>
+            <li><time datetime="2026-12-14">12月14日</time><span>91秀摄影专题上线：如何在日常街景中判断光线方向与色温关系。</span></li>
+            <li><time datetime="2026-12-09">12月9日</time><span>原创设计扶持计划公布本季入选作品，十二件作品进入打样阶段。</span></li>
+            <li><time datetime="2026-12-04">12月4日</time><span>成员共读会回顾：从面料成分表读懂一件衣服的真实成本结构。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="creators" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Creators</span>
+        <h2>91秀上的创作者</h2>
+        <p>他们来自不同城市、不同行业，但都把「表达」当成日常的一部分。关注之后，你可以在91秀第一时间看到他们的新作品与幕后记录。</p>
+      </div>
+      <div class="creator-grid">
+
+        <div class="creator">
+          <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70" alt="91秀创作者林亦然，改造服装设计者" loading="lazy" width="300" height="300">
+          <h3>林亦然</h3>
+          <span class="role">服装改造 · 手作</span>
+          <p>专注旧衣重构，擅长把日常布料变成结构感单品，作品多以系列形式连续更新。</p>
+          <div class="creator-btns">
+            <button class="mini-btn follow-btn" type="button">关注</button>
+            <button class="mini-btn profile-btn" type="button" data-name="林亦然" data-detail="服装改造创作者，累计在91秀发布原创改造作品86件，偏爱低饱和配色与不对称剪裁。">简介</button>
+          </div>
+        </div>
+
+        <div class="creator">
+          <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="91秀创作者陈嘉树，街头摄影师" loading="lazy" width="300" height="300">
+          <h3>陈嘉树</h3>
+          <span class="role">街头摄影 · 夜景</span>
+          <p>用固定焦段记录城市夜晚，画面里常有霓虹、玻璃与行人，偏爱等待而非摆拍。</p>
+          <div class="creator-btns">
+            <button class="mini-btn follow-btn" type="button">关注</button>
+            <button class="mini-btn profile-btn" type="button" data-name="陈嘉树" data-detail="街头摄影师，坚持同一台相机拍摄七年，在91秀连载城市夜行系列影像。">简介</button>
+          </div>
+        </div>
+
+        <div class="creator">
+          <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=70" alt="91秀创作者苏禾，平面与周边设计师" loading="lazy" width="300" height="300">
+          <h3>苏禾</h3>
+          <span class="role">平面设计 · 周边</span>
+          <p>喜欢做小体量物件，把城市里的字体与符号收进徽章、贴纸和胸针之中。</p>
+          <div class="creator-btns">
+            <button class="mini-btn follow-btn" type="button">关注</button>
+            <button class="mini-btn profile-btn" type="button" data-name="苏禾" data-detail="平面与周边设计师，作品以图形符号为主，在91秀开设「一周一个符号」栏目。">简介</button>
+          </div>
+        </div>
+
+        <div class="creator">
+          <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70" alt="91秀创作者何嘉怡，配饰搭配顾问" loading="lazy" width="300" height="300">
+          <h3>何嘉怡</h3>
+          <span class="role">配饰搭配 · 造型</span>
+          <p>专注配饰与整体造型的比例关系，擅长用最简单的物件调整穿搭重心。</p>
+          <div class="creator-btns">
+            <button class="mini-btn follow-btn" type="button">关注</button>
+            <button class="mini-btn profile-btn" type="button" data-name="何嘉怡" data-detail="配饰搭配顾问，在91秀持续更新「三件单品」搭配专栏，强调克制与层次。">简介</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-inline:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于91秀，你可能想知道</h2>
+      </div>
+      <div class="faq">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91秀是一个什么样的社区？<span class="sign">+</span></button>
+          <div class="faq-a"><p>91秀是面向年轻人的潮流创意社区，成员在这里分享穿搭实验、街头摄影与原创设计，也能参与线下活动、浏览资讯和关注喜欢的创作者。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在91秀发布作品需要具备专业基础吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不需要。无论是第一次尝试改造旧衣，还是刚学会用相机拍下一条街，我们都欢迎。社区更看重真实的记录与表达，完整的过程往往比精致的成品更打动人。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品被收录后会有什么展示机会？<span class="sign">+</span></button>
+          <div class="faq-a"><p>编辑会定期从社区中挑选内容进入专题与首页推荐，部分原创设计还会进入扶持计划，获得打样与线下市集的展示机会。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何联系投稿或提出内容建议？<span class="sign">+</span></button>
+          <div class="faq-a"><p>点击页面中的「提交我的作品」入口填写基本信息即可，我们的编辑会在三个工作日内回复。若你希望讨论专题方向，也可以在入口中备注说明。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91秀的内容版权如何保障？<span class="sign">+</span></button>
+          <div class="faq-a"><p>成员发布的作品默认归属于本人，社区仅在获得同意后用于专题展示与推荐位，并在引用时保留作者署名与原始链接。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="reveal">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>加入91秀，让下一个灵感被更多人看见</h2>
+          <p>无论你手里拿的是相机、剪刀还是画笔，91秀都为你留了一个位置。提交作品、参与活动、认识同频的伙伴，从这里开始。</p>
+        </div>
+        <button class="btn" id="openSubmit" type="button">提交我的作品</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>关于91秀</h3>
+        <p>91秀是一个以真实风格为核心的潮流创意社区，聚合穿搭、街头摄影与原创设计内容，帮助每一位创作者被看见、被理解。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#works">灵感作品</a></li>
+          <li><a href="#stories">潮流资讯</a></li>
+          <li><a href="#creators">创作者</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">作品投稿</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>合作邮箱：hello@91xiu.example</li>
+          <li>社区地址：创意街区二楼共享空间</li>
+          <li>服务时间：周一至周六 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91秀 · 潮流创意社区</span>
+      <span>本站内容为社区成员原创分享，转载请注明91秀与作者署名。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">创作档案</h3>
+    <p id="modalDetail"></p>
+    <div class="modal-btns">
+      <button class="btn btn-plain" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">提交我的91秀作品</h3>
+    <p>留下你的作品名称与联系方式，编辑会在三个工作日内与你沟通展示安排。</p>
+    <label for="submitName" class="sr-only" style="position:absolute;left:-9999px">作品名称</label>
+    <input id="submitName" type="text" placeholder="作品名称，例如：夜市霓虹抓拍">
+    <label for="submitContact" class="sr-only" style="position:absolute;left:-9999px">联系方式</label>
+    <input id="submitContact" type="text" placeholder="联系方式：邮箱或微信">
+    <div class="modal-btns">
+      <button class="btn btn-plain" id="submitCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="submitSend" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#workGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.dataset.cat;
+      var title=card.dataset.title.toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchKw=(kw===''||title.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      if(matchCat&&matchKw){card.classList.remove('hidden');visible++;}
+      else{card.classList.add('hidden');}
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){applyFilter();}});
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent=n-1;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent=n+1;
+        toast('感谢你的喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        toast('已移出收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        toast('已收藏到你的灵感夹');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+(btn.dataset.url||'');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){toast('链接已复制，去分享给朋友吧');},function(){toast('复制失败，请手动复制地址栏链接');});
+      }else{
+        toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* 关注 / 简介 */
+  document.querySelectorAll('.follow-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        btn.textContent='关注';
+        toast('已取消关注');
+      }else{
+        btn.classList.add('active');
+        btn.textContent='已关注';
+        toast('关注成功，新作品会第一时间推送给你');
+      }
+    });
+  });
+
+  var mask=document.getElementById('modalMask');
+  var modalDetail=document.getElementById('modalDetail');
+  document.querySelectorAll('.profile-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.getElementById('modalTitle').textContent=btn.dataset.name+' · 创作档案';
+      modalDetail.textContent=btn.dataset.detail;
+      mask.classList.add('show');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitMask=document.getElementById('submitMask');
+  document.getElementById('openSubmit').addEventListener('click',function(){
+    submitMask.classList.add('show');
+  });
+  document.getElementById('submitCancel').addEventListener('click',function(){
+    submitMask.classList.remove('show');
+  });
+  submitMask.addEventListener('click',function(e){if(e.target===submitMask)submitMask.classList.remove('show');});
+  document.getElementById('submitSend').addEventListener('click',function(){
+    var name=document.getElementById('submitName').value.trim();
+    var contact=document.getElementById('submitContact').value.trim();
+    if(!name||!contact){
+      toast('请填写作品名称和联系方式');
+      return;
+    }
+    submitMask.classList.remove('show');
+    document.getElementById('submitName').value='';
+    document.getElementById('submitContact').value='';
+    toast('提交成功，编辑会在三个工作日内联系你');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      mask.classList.remove('show');
+      submitMask.classList.remove('show');
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91秀",
+  "alternateName":"91秀潮流创意社区",
+  "url":"https://www.91xiu.example/",
+  "description":"91秀是面向年轻人的潮流创意社区，汇聚时尚穿搭、街头摄影、原创设计与创作者专访，涵盖活动资讯与互动内容。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.91xiu.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"91秀",
+    "email":"hello@91xiu.example"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"91秀是一个什么样的社区？","acceptedAnswer":{"@type":"Answer","text":"91秀是面向年轻人的潮流创意社区，成员在这里分享穿搭实验、街头摄影与原创设计。"}},
+    {"@type":"Question","name":"在91秀发布作品需要具备专业基础吗？","acceptedAnswer":{"@type":"Answer","text":"不需要，社区更看重真实的记录与表达，初学者同样可以投稿。"}},
+    {"@type":"Question","name":"91秀的内容版权如何保障？","acceptedAnswer":{"@type":"Answer","text":"成员作品默认归属本人，社区仅在获得同意后用于专题展示并保留署名。"}}
+  ]
+}
+</script>
+</body>
+</html>
